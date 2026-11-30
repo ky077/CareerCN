@@ -113,7 +113,7 @@
                     <a class="icon-link icon-link-hover card-go-intro" href="explore1.html">查看门类介绍<i class="bi bi-arrow-right ms-1"></i></a>
                   </div>
                   <div class="card-info">包含<span class="card-info-count">1</span>个专业类
-                    <a class="btn btn-sm card-info-toggle" href="#collapse-01" data-bs-toggle="collapse" role="button" aria-expanded="false">展开专业</a>
+                    <a class="btn btn-sm card-info-toggle collapsed" href="#collapse-01" data-bs-toggle="collapse" role="button" aria-expanded="false">收合专业</a>
                   </div>
                 </div>
                 <div class="card-footer">
@@ -350,6 +350,12 @@ $(document).ready(function() {
 	  event.preventDefault();
 	});
 
+	$('#categoryList').on('show.bs.collapse hide.bs.collapse', '.card-list', function (event) {
+	  $(this).closest('.card').find('.card-info-toggle').text(
+	    event.type === 'show' ? '收合专业' : '展开专业'
+	  );
+	});
+
 	//探索學科專業清單
 	$.getJSON("Content/json/categories.json", function (res) {
     allCategories = res.data || [];
@@ -410,7 +416,7 @@ function renderCategories(data, expandMatches = false) {
           </div>
           <div class="card-info">
             包含<span class="card-info-count">${(category.majors || []).length}</span>个专业类
-            <a class="btn btn-sm card-info-toggle" href="#${collapseId}" data-bs-toggle="collapse" role="button" aria-expanded="false">展开专业</a>
+            <a class="btn btn-sm card-info-toggle collapsed" href="#${collapseId}" data-bs-toggle="collapse" role="button" aria-expanded="false">展开专业</a>
           </div>
         </div>
         <div class="card-footer">
