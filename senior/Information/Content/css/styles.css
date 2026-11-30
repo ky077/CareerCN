@@ -452,7 +452,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .index .step .step-icon.flip { transform: rotateY(180deg); }
 .index .step .step-icon.flip .step-icon-back img { animation: fadeOut .3s; opacity: 0; }
 @media screen and (min-width: 992px) { .index .step .step-title + .row > [class*="col"] { position: relative; }
-  .index .step .step-title + .row > [class*="col"] .step-path { position: absolute; top: 75%; left: 25%; width: 50%; height: 50%; z-index: -1; pointer-events: none; clip-path: inset(0 100% 0 0); transition: clip-path 2s linear; }
+  .index .step .step-title + .row > [class*="col"] > .row { position: relative; z-index: 1; }
+  .index .step .step-title + .row > [class*="col"] .step-path { position: absolute; top: 75%; left: 25%; width: 50%; height: 50%; z-index: 0; pointer-events: none; clip-path: inset(0 100% 0 0); transition: clip-path 2s linear; }
   .index .step .step-title + .row > [class*="col"].step-path-visible .step-path { clip-path: inset(0 0 0 0); }
   .index .step .step-title + .row > [class*="col"]:nth-child(2) .step-path { transform: scaleX(-1); } }
 @media screen and (max-width: 991.98px) { .index .step .step-path { display: none; } }
