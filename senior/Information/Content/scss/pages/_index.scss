@@ -228,6 +228,7 @@
 		}
   }
   .step{
+		background-color: tint-color($cyan, 90%);
 		padding-top: map-get($spacers, 7);
 		padding-bottom: map-get($spacers, 7);
 		.step-title{
@@ -387,7 +388,6 @@
 					left: 25%;
 					width: 50%;
 					height: 50%;
-					z-index: -1;
 					pointer-events: none;
 					clip-path: inset(0 100% 0 0);
 					transition: clip-path 2s linear;
@@ -406,6 +406,7 @@
 		}
 	}
 	.join-us{ 
+		background-color: tint-color($cyan, 90%);
 		background-image: url("../img/index/join-bg.png");
 		background-position: center bottom;
 		background-size: 100% 100%;

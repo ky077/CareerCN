@@ -1,13 +1,11 @@
 .myRecommend{
-	background-attachment: fixed;
-	background-image: escape-svg(url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='5' height='5' viewBox='0 0 100 100'%3E%3C!-- https://www.svgbackgrounds.com/set/free-svg-backgrounds-and-patterns/ --%3E%3Crect fill='#{$cyan-100}' width='100' height='100'/%3E%3Crect x='0' y='0' width='50' height='50' fill-opacity='0.05' fill='#{$primary}'/%3E%3C/svg%3E"));
 }
 
 //左
 .user-data{
 	background-color:$white;
 	border-radius: $border-radius-xl;
-	box-shadow: $box-shadow-sm;
+	box-shadow: $card-box-shadow;
 	padding: $spacer;
 	text-align: center;
 	&.sticky-top{
@@ -18,9 +16,9 @@
 		height: 5rem;
 		font-size: calc(5rem*.4);
 		margin: 0 auto;
-		background-color: $primary;
+		background-color: $secondary;
 		color: $white;
-		border: 5px solid $primary-400;
+		border: 5px solid $secondary-400;
 	}
 	.user-data-name{
 		font-weight: 500;
@@ -62,7 +60,7 @@
 			margin-bottom: map-get($spacers, 5); 
 		}
 	}
-	.myRecommend-card{
+	.myRecommend-card{ 
 		border-color: transparent;	
 		background-color: transparent;	
 		height: 100%;
@@ -73,7 +71,7 @@
 		.card-body{
 			background-color: $white;
 			border-radius: $border-radius-xl;
-			box-shadow: $box-shadow-sm;	
+			box-shadow: $card-box-shadow;
 		}
 	}	
 	.myRecommend-title{
@@ -93,6 +91,10 @@
 		}	
 		.myRecommend-title{
 			margin-bottom: 1rem;
+			strong{
+				font-weight: $font-weight-semibold;
+				color: $color;	
+			}
 		}
 		[class*="btn-outline-"] {
 			border-color: $color;
@@ -105,16 +107,23 @@
 	}
 	.data-tested{//已測驗
 		.myRecommend-title{ 
+			&::before{
+				content: "";
+				display: inline-block;
+				width: 2rem;
+				height: 2rem;
+				margin-right: .25rem;
+				vertical-align: middle;
+			}
 			&::after{
 				content: "";
 				display: block;
 				width: 100%;
-				height: 1px;
-				background: -webkit-linear-gradient(left, rgba($color, 1) 0%, transparent 75%);
-				background: -o-linear-gradient(left, rgba($color, 1) 0%, transparent 75%);
-				background: linear-gradient(to right, rgba($color, 1) 0%, transparent 75%); 
+				height: 2px;
+				background: -webkit-linear-gradient(left, rgba($light-color, 1) 0%, rgba($color, 1) 50%, transparent 75%);
+				background: -o-linear-gradient(left, rgba($light-color, 1) 0%, rgba($color, 1) 50%, transparent 75%);
+				background: linear-gradient(to right, rgba($light-color, 1) 0%, rgba($color, 1) 50%, transparent 75%); 
 				border-radius: $border-radius; 
-				margin-top: .5rem;
 				vertical-align: middle;
 			}
 		}
@@ -129,6 +138,18 @@
 				display: flex;
     		flex-direction: column;
     		justify-content: flex-end;
+				&::before{
+					content: "";
+					display: block;
+					width: 10rem;
+					height: 3rem;
+					position: absolute;
+					bottom: 0;
+					left: 50%;
+					transform: translate(-50%, 1rem);
+					border-radius: 50%;
+					z-index: -1;
+				}
 				&::after{ 
 					content: "";
 					display: flex;
@@ -137,35 +158,60 @@
 					width: 6rem;
 					height: 2rem;
 					font-family: $font-family-monospace;
-					font-size: $font-size-lg;
+					font-size: 2rem;
 					font-weight: 900;
 					color: $border-color;
-					text-shadow: none;
-					border: 1px solid $border-color;
-					background-color: rgba($border-color, .1);
-					border-radius: $border-radius-xl $border-radius-xl $border-radius $border-radius;
-					margin-top: .5rem;
+					text-shadow: 1px 1px rgba($white, .75);
+					border: 1px solid rgba($border-color, .6);
+					border-radius: 3rem 3rem 3rem 3rem / .75rem .75rem .75rem .75rem;
+					margin-top: -.75rem;
+					padding-top: 1rem;
 				}
 			}
 			.myRecommend-symbol-item:nth-child(1){
 				order: 2;
+				&::before{
+          background: radial-gradient(ellipse at center, $orange-400 0%, transparent 50%); 
+				}
 				&::after{
 					content: "1";
-					height: 2.5rem*3;
+					height: 2.5rem*4;
+					border-color: $orange-300;
+					color: $orange-600;
+					background: url("data:image/svg+xml,%3Csvg id='wreath-laurel' xmlns='http://www.w3.org/2000/svg' version='1.1' viewBox='0 0 1016.3 1016.3'%3E %3C!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84) --%3E %3Cdefs%3E %3Cstyle%3E .st0 %7B fill: %23f8b62d; %7D %3C/style%3E %3C/defs%3E %3Cg id='wreath-laurel1'%3E %3Cpath class='st0' d='M666.7,736.4c-1.8,16.7,18.6,32.4,45.4,35.3,26.8,2.8,67.4-23.5,67.4-23.5,0,0-34.3-34-61.1-36.9C691.6,708.5,668.4,719.8,666.7,736.4Z'/%3E %3Cpath class='st0' d='M656.6,701.2c12.2,6.6,30.7-4.2,41.3-23.7,10.6-19.8,3.1-59.2,3.1-59.2,0,0-37,15.7-47.5,35.3C643,673.4,644.4,694.6,656.6,701.2Z'/%3E %3Cpath class='st0' d='M733.2,659.1c13.6,3.2,28.7-11.9,33.9-33.6,5.2-21.8-12.2-58-12.2-58,0,0-31.6,24.6-36.8,46.4C712.9,635.6,719.7,655.9,733.2,659.1Z'/%3E %3Cpath class='st0' d='M801,601.3c13.8,2.5,28-13.4,32-35.4,3.9-22-15.4-57.3-15.4-57.3,0,0-30.2,26.4-34.1,48.5C779.5,579.1,787.4,598.9,801,601.3Z'/%3E %3Cpath class='st0' d='M862.3,530.1c12.3,0,22-16.1,22.1-35.7,0-19.8-22.4-47.2-22.4-47.2,0,0-22.1,27.6-22,47.4C840.2,514.2,850.1,530.2,862.3,530.1Z'/%3E %3Cpath class='st0' d='M900.7,461c11.2-1,18.8-16.6,17-34.5-1.9-18-24.5-41.1-24.5-41.1,0,0-17.7,27.2-15.9,45.1C879,448.5,889.5,462.1,900.7,461Z'/%3E %3Cpath class='st0' d='M925.2,388c9.2-2.7,13-16.8,8.6-31.6-4.3-14.6-27-30.2-27-30.2,0,0-10.4,25.5-6,40.2C905.2,381,916.1,390.7,925.2,388Z'/%3E %3Cpath class='st0' d='M934.5,324.6c9.2-2.6,13.1-16.8,8.7-31.5-4.3-14.7-26.9-30.3-26.9-30.3,0,0-10.6,25.4-6.1,40.1C914.5,317.6,925.4,327.3,934.5,324.6Z'/%3E %3Cpath class='st0' d='M799.1,671.7c-26.9,2.1-47.7,17.1-46.5,33.8,1.3,16.7,24,28.6,50.9,26.7,26.9-1.9,62.3-35,62.3-35C865.8,697.2,826.1,669.8,799.1,671.7Z'/%3E %3Cpath class='st0' d='M858.7,614.3c-25.9,7.4-42.9,26.7-38.3,42.8s29.4,22.9,55.4,15.4c25.8-7.5,53.5-47.2,53.5-47.2C929.3,625.3,884.7,606.7,858.7,614.3Z'/%3E %3Cpath class='st0' d='M909.8,549.2c-19.3,12-28.9,31.5-21.4,43.5,7.5,12,29.3,11.9,48.6,0,19.3-12.2,32.7-50.8,32.7-50.8C969.7,541.9,929.2,537,909.8,549.2Z'/%3E %3Cpath class='st0' d='M928.2,518.3c10,10.7,32,6.2,49.1-9.8,17.1-16.1,23-57.8,23-57.8,0,0-42.1,3.1-59.1,19.2C924,485.9,918.3,507.6,928.2,518.3Z'/%3E %3Cpath class='st0' d='M965.6,394.3c-13.7,15.8-16.8,35.5-7,43.9,9.8,8.6,28.9,2.6,42.6-13.1,13.8-15.8,15.1-53.4,15.1-53.4C1016.3,371.7,979.4,378.4,965.6,394.3Z'/%3E %3Cpath class='st0' d='M972.9,327c-10.3,14-11.6,30.3-3.1,36.7,8.7,6.4,24,.4,34.3-13.5,10.3-13.8,9-44.8,9-44.8C1013.1,305.4,983.2,313.2,972.9,327Z'/%3E %3Cpath class='st0' d='M966.2,310c9.8,4.2,23-4.9,29.9-20.6,6.8-15.5-1.2-45-1.2-45,0,0-27.1,14.1-34,29.8C954.2,289.8,956.6,305.8,966.2,310Z'/%3E %3Cpath class='st0' d='M850.2,586.4c33.6-41.3,61.8-87.2,81.4-136.7,9.7-24.9,17-50.6,20.8-76.9,3.6-26.4,3.7-53.6-3.2-79.2l-1.5.3c11.2,52-3,105.2-23.3,152.8-20.6,47.9-49.6,92.3-83.8,131.6-34.4,39.2-74.6,73-118.2,100.6-43.6,27.9-92.8,47.3-145.1,53.9v1.6c53.5,2.4,106.7-15.6,153-42.1C777.1,665.3,816.4,627.6,850.2,586.4Z'/%3E %3Cpath class='st0' d='M371.6,711.3c-26.8,2.9-61.2,36.9-61.2,36.9,0,0,40.7,26.3,67.5,23.5,26.8-2.9,47.2-18.6,45.3-35.3C421.6,719.8,398.4,708.5,371.6,711.3Z'/%3E %3Cpath class='st0' d='M433.3,701.2c12.3-6.6,13.7-27.8,3.1-47.6-10.5-19.6-47.4-35.3-47.4-35.3,0,0-7.4,39.4,3.1,59.2C402.6,697,421.1,707.8,433.3,701.2Z'/%3E %3Cpath class='st0' d='M356.7,659.1c13.6-3.2,20.3-23.5,15.1-45.2-5.1-21.8-36.8-46.4-36.8-46.4,0,0-17.2,36.2-12.1,58C328.1,647.2,343.2,662.3,356.7,659.1Z'/%3E %3Cpath class='st0' d='M288.9,601.3c13.7-2.4,21.5-22.2,17.6-44.2-3.9-22.1-34.2-48.5-34.2-48.5,0,0-19.2,35.3-15.4,57.3C260.9,587.9,275.1,603.8,288.9,601.3Z'/%3E %3Cpath class='st0' d='M227.6,530.1c12.3,0,22.2-15.9,22.4-35.5,0-19.8-22-47.4-22-47.4,0,0-22.3,27.4-22.4,47.2C205.6,514,215.4,530,227.6,530.1Z'/%3E %3Cpath class='st0' d='M189.2,461c11.2,1.1,21.7-12.5,23.5-30.5,1.7-17.9-16-45.1-16-45.1,0,0-22.6,23.1-24.5,41.1C170.5,444.4,178.1,460,189.2,461Z'/%3E %3Cpath class='st0' d='M156.1,356.4c-4.4,14.8-.6,28.9,8.6,31.6,9.1,2.7,20.1-7,24.4-21.6,4.5-14.7-5.9-40.2-5.9-40.2C183.2,326.2,160.5,341.8,156.1,356.4Z'/%3E %3Cpath class='st0' d='M155.5,324.6c9,2.7,20-7,24.3-21.7,4.4-14.7-6.2-40.1-6.2-40.1,0,0-22.6,15.6-26.9,30.3C142.4,307.8,146.3,322,155.5,324.6Z'/%3E %3Cpath class='st0' d='M337.3,705.5c1.3-16.7-19.5-31.7-46.4-33.8-27-1.9-66.7,25.5-66.7,25.5,0,0,35.3,33.1,62.2,35C313.3,734.1,336.1,722.2,337.3,705.5Z'/%3E %3Cpath class='st0' d='M269.5,657.1c4.8-16.1-12.4-35.4-38.3-42.8-25.8-7.6-70.6,11-70.6,11,0,0,27.8,39.7,53.7,47.2C240.1,680,264.9,673.1,269.5,657.1Z'/%3E %3Cpath class='st0' d='M201.6,592.7c7.5-12-2.2-31.5-21.4-43.5-19.5-12.2-60-7.3-60-7.3,0,0,13.5,38.6,32.8,50.7C172.2,604.6,194,604.7,201.6,592.7Z'/%3E %3Cpath class='st0' d='M161.8,518.3c10-10.7,4.1-32.4-13-48.4-17.1-16.1-59.1-19.2-59.1-19.2,0,0,5.8,41.7,23,57.8C129.8,524.5,151.7,529,161.8,518.3Z'/%3E %3Cpath class='st0' d='M131.3,438.2c9.9-8.4,6.7-28.1-6.9-43.9-13.8-15.9-50.8-22.6-50.8-22.6,0,0,1.4,37.6,15.2,53.4C102.5,440.8,121.5,446.8,131.3,438.2Z'/%3E %3Cpath class='st0' d='M120.1,363.7c8.5-6.4,7.3-22.7-3-36.7-10.3-13.8-40.3-21.6-40.3-21.6,0,0-1.2,31,9.1,44.8C96.3,364.1,111.5,370.1,120.1,363.7Z'/%3E %3Cpath class='st0' d='M123.7,310c9.7-4.2,12.1-20.2,5.3-35.8-6.8-15.7-33.8-29.8-33.8-29.8,0,0-8.2,29.5-1.3,45C100.7,305.1,114,314.2,123.7,310Z'/%3E %3Cpath class='st0' d='M249.3,578.3c-34-39.3-63.1-83.7-83.7-131.6-20.3-47.6-34.4-100.8-23.3-152.8l-1.5-.3c-6.9,25.6-6.9,52.8-3.2,79.2,3.8,26.3,11.2,52,20.8,76.9,19.6,49.5,47.7,95.4,81.4,136.7,33.7,41.2,73.1,78.9,119.8,105.9,46.4,26.5,99.5,44.5,153,42.1v-1.6c-52.3-6.6-101.4-26-145-53.9C324,651.3,283.7,617.5,249.3,578.3Z'/%3E %3C/g%3E %3C/svg%3E") no-repeat, 
+						radial-gradient(ellipse 60% .75rem at 50% .375rem, rgba($orange-400, .75) 0%, rgba($white, .9) 95%, transparent 100%), 
+						linear-gradient(to right, $orange-300 0%, $orange-100 50%, $orange-300 100%);
+					background-size: 80% auto, auto, auto; 
+					background-position: top 70% center, center, center;
 				}
 			}
 			.myRecommend-symbol-item:nth-child(2){
 				order: 1;
+				&::before{
+          background: radial-gradient(ellipse at center, $gray-500 0%, transparent 50%); 
+				}
 				&::after{
 					content: "2";
-					height: 2.5rem*2;
+					height: 2.5rem*3;
+					border-color: $gray-400;
+					color: $gray-600;
+					background: radial-gradient(ellipse 60% .75rem at 50% .375rem, rgba($gray-500, .75) 0%, rgba($white, .9) 95%, transparent 100%), 
+						linear-gradient(to right, $gray-400 0%, $gray-100 50%, $gray-400 100%);
+					
 				}
 			}
 			.myRecommend-symbol-item:nth-child(3){
 				order: 2;
+				&::before{
+          background: radial-gradient(ellipse at center, $red-400 0%, transparent 50%); 
+				}
 				&::after{
 					content: "3";
-					height: 2.5rem*1;
+					height: 2.5rem*2;
+					border-color: $red-300;
+					color: $red-600;
+					background: radial-gradient(ellipse 60% .75rem at 50% .375rem, rgba($red-400, .75)  0%, rgba($white, .9) 95%, transparent 100%), 
+						linear-gradient(to right, $red-300 0%, $red-100 50%, $red-300 100%);
 				}
 			}
 		}
@@ -178,7 +224,7 @@
 			display: flex;
 			flex-direction: column;
 			gap: $spacer;
-			background-color: rgba($border-color, .2);
+			background-color: rgba(lighten($color, 20%), .075);
 			border-radius: $border-radius-xl;
 			padding: $grid-gutter-width;
 			margin: 1rem auto;
@@ -187,15 +233,19 @@
 			}
 			.myRecommend-group-title{
 				font-size: $font-size-sm;
-				color: $body-secondary-color;
+				color: $body-color;
 				margin-bottom: 0;
+				> i{
+					color: $color;
+					vertical-align: middle;
+				}
 			}
 			.disc-btn{
 				&::after{
 					content: "\F138";
 					display: inline;
 					font-family: "bootstrap-icons"; 
-					color: $border-color;
+					color: $color;
 					margin-left: auto;
 				}
 			}
@@ -210,9 +260,23 @@
 
 .myRecommend-TA{
 	@include myRecommendStyle($TA-color, $TA-light-color);
+	.data-tested{//已測驗
+		.myRecommend-title{ 
+			&::before{
+				background-image: escape-svg(url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 640'%3E%3C!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--%3E%3Cpath fill='#{$TA-light-color}' d='M184 120C184 89.1 209.1 64 240 64L264 64C281.7 64 296 78.3 296 96L296 544C296 561.7 281.7 576 264 576L232 576C202.2 576 177.1 555.6 170 528C169.3 528 168.7 528 168 528C123.8 528 88 492.2 88 448C88 430 94 413.4 104 400C84.6 385.4 72 362.2 72 336C72 305.1 89.6 278.2 115.2 264.9C108.1 252.9 104 238.9 104 224C104 179.8 139.8 144 184 144L184 120zM456 120L456 144C500.2 144 536 179.8 536 224C536 239 531.9 253 524.8 264.9C550.5 278.2 568 305 568 336C568 362.2 555.4 385.4 536 400C546 413.4 552 430 552 448C552 492.2 516.2 528 472 528C471.3 528 470.7 528 470 528C462.9 555.6 437.8 576 408 576L376 576C358.3 576 344 561.7 344 544L344 96C344 78.3 358.3 64 376 64L400 64C430.9 64 456 89.1 456 120z'/%3E%3C/svg%3E"));
+			}
+		}
+	}
 }
 .myRecommend-TI{
 	@include myRecommendStyle($TI-color, $TI-light-color);
+	.data-tested{//已測驗
+		.myRecommend-title{ 
+			&::before{
+				background-image: escape-svg(url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 640'%3E%3C!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--%3E%3Cpath fill='#{$TI-light-color}' d='M305 151.1L320 171.8L335 151.1C360 116.5 400.2 96 442.9 96C516.4 96 576 155.6 576 229.1L576 231.7C576 343.9 436.1 474.2 363.1 529.9C350.7 539.3 335.5 544 320 544C304.5 544 289.2 539.4 276.9 529.9C203.9 474.2 64 343.9 64 231.7L64 229.1C64 155.6 123.6 96 197.1 96C239.8 96 280 116.5 305 151.1z'/%3E%3C/svg%3E"));
+			}
+		}
+	}
 }
 
 

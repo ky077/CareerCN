@@ -1,16 +1,12 @@
 main.news {
-  background: -webkit-linear-gradient(rgba($primary-100, .25) 0%, rgba(0, 0, 0, 0) 5rem);
-  background: -o-linear-gradient(rgba($primary-100, .25) 0%, rgba(0, 0, 0, 0) 5rem);
-  background: linear-gradient(rgba($primary-100, .25) 0%, rgba(0, 0, 0, 0) 5rem);
 	padding-top: map-get($spacers, 4); 
 	padding-bottom: map-get($spacers, 4); 
 }
 .news-nav {
-  font-size: $font-size-lg;
+	font-size: $font-size-lg;
   .nav-link {
     position: relative;
     color: $body-secondary-color;
-
     &::after {
       content: '';
       position: absolute;
@@ -48,30 +44,29 @@ main.news {
       background-color: $white;
       border: 0;
       border-radius: $border-radius-lg;
+			box-shadow: $card-box-shadow;
     }
 		.card-img-top {
 				border-top-left-radius: $border-radius-lg;
 				border-top-right-radius: $border-radius-lg;
 		}
     .card-title {
-      font-size: $font-size-base*1.375;
-      font-weight: $font-weight-semibold;
-      line-height: $line-height-base;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      display: -webkit-box;
-      -webkit-line-clamp: 1;
-      -webkit-box-orient: vertical;
-      min-height: calc(1em * #{$line-height-base} * 1);
-      &:hover, &:focus, &:active, &.hover, &.focus, &.active, {
-        color: $primary;
-      }
-      a {
-        color: $body-color;
-        &:hover, &:focus, &:active, &.hover, &.focus, &.active, {
+			a {
+				display: block;
+				font-size: $font-size-base*1.375;
+				font-weight: $font-weight-semibold;
+				line-height: $line-height-base;
+				overflow: hidden;
+				text-overflow: ellipsis;
+				display: -webkit-box;
+				-webkit-line-clamp: 1;
+				-webkit-box-orient: vertical;
+				min-height: calc(1em * #{$line-height-base} * 1);
+				color: $body-color;
+				&:hover, &:focus, &:active, &.hover, &.focus, &.active, {
           color: $primary;
         }
-      }
+			}
     }
     .card-text {
       font-weight: $font-weight-light;

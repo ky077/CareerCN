@@ -1,19 +1,18 @@
 .page-header {
-	background: linear-gradient(rgba($indigo, .5), rgba($indigo, .25)),
-		          linear-gradient(to bottom right, $primary 0%, $secondary 50%);
+	background: linear-gradient(rgba($indigo, .5), rgba($indigo, .25)), linear-gradient(to bottom right, $primary 0%, $secondary 50%);
 	background-blend-mode: color-burn;
 	color: $white;
 	padding-top: map-get($spacers, 7);
-  padding-bottom: map-get($spacers, 7);
-  position: relative;
-  .page-header-title {
-    font-size: 3.5rem;
-    font-weight: bold;
-    text-align: center;
-    margin-bottom: 0;
+	padding-bottom: map-get($spacers, 7);
+	position: relative;
+	.page-header-title {
+		font-size: 3.5rem;
+		font-weight: bold;
+		text-align: center;
+		margin-bottom: 0;
 		color: $white;
-  }
-	.page-header-slogan{
+	}
+	.page-header-slogan {
 		display: block;
 		color: rgba($white, .5);
 		font-size: $font-size-base;
@@ -29,10 +28,10 @@
 			}
 		}
 		.breadcrumb-item + .breadcrumb-item::before {
-			color: $navbar-dark-color;	
+			color: $navbar-dark-color;
 		}
-		.breadcrumb-item.active{
-			color: $navbar-dark-active-color;	
+		.breadcrumb-item.active {
+			color: $navbar-dark-active-color;
 		}
 	}
 }

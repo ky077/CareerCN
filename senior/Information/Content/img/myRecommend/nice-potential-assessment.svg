@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 650" role="img" aria-labelledby="title desc">
+  <title id="title">讚寶探索生涯潛能</title>
+  <desc id="desc">原版讚寶舉著放大鏡，檢視自己頭頂的潛能光芒。</desc>
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e7faff" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#a4e9ff" stop-opacity=".42"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#00bbff"/>
+      <stop offset="1" stop-color="#0071be"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0050a5"/>
+      <stop offset="1" stop-color="#003983"/>
+    </linearGradient>
+  </defs>
+  <!-- Keep the supplied mascot pixels intact: all added artwork is separate. -->
+  <image x="112" y="194" width="476" height="432" xlink:href="../nice-hi.png"/>
+  <g fill="none" stroke="#00bbff" stroke-linecap="round" opacity=".8">
+    <path d="M338 259c-15 16-24 32-29 53" stroke-width="4" stroke-dasharray="3 11"/>
+    <path d="M317 274l-5 19m-12-11 7 15" stroke-width="3"/>
+  </g>
+  <g transform="rotate(-36 369 232)">
+    <rect x="356" y="222" width="27" height="213" rx="13.5" fill="url(#handle)" stroke="#fff" stroke-width="6"/>
+    <rect x="359" y="380" width="21" height="48" rx="10" fill="#00a9e9"/>
+  </g>
+  <circle cx="295" cy="157" r="88" fill="white" opacity=".92"/>
+  <circle cx="295" cy="157" r="76" fill="url(#glass)" stroke="url(#rim)" stroke-width="15"/>
+  <circle cx="295" cy="157" r="64" fill="none" stroke="white" stroke-width="3" opacity=".85"/>
+  <!-- A small potential spark inside the lens, using the project's ability colors. -->
+  <path d="M295 108c8 25 14 31 39 39-25 8-31 14-39 39-8-25-14-31-39-39 25-8 31-14 39-39z" fill="#f5c51d" stroke="white" stroke-width="4"/>
+  <circle cx="245" cy="181" r="7" fill="#42bfed"/>
+  <circle cx="343" cy="187" r="6" fill="#a0c715"/>
+  <path d="M385 86v-16m-8 8h16M199 111v-12m-6 6h12" stroke="#00bbff" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,10 +1,44 @@
 .test{
 	.page-header{
-
+		&::before{  
+			content: "";
+			display: block;
+			width: 100%;
+			height: 100%;
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background-image: url("../img/test/bg.png");
+			background-repeat: no-repeat;
+			background-size: 100% 100%;
+			background-position: center;
+		}
+		&::after{  
+			content: "";
+			display: block;
+			width: 100%;
+			height: 100%;
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background-image: url("../img/test/bg-cover.png");
+			background-repeat: no-repeat;
+			background-size: 100% auto;
+			background-position: center bottom;
+		}
+		>[class*="container"]{
+			position: relative;
+			z-index: 1;
+		}
 	}
 }
 .test-feature{
 	padding-top: map-get($spacers, 5);
+	padding-bottom: map-get($spacers, 5);
 	position: relative;
 	&::after{
 		content: "";
@@ -44,23 +78,41 @@
 				transform: translate(-50%, -50%);
 				width: 45%;
 				filter: invert(100%) sepia(100%) saturate(0%) hue-rotate(129deg) brightness(103%) contrast(102%)
-						drop-shadow(.15rem .15rem rgba(#FF6F00, .35));
+				     		drop-shadow(0 0 .75rem rgba(255, 187, 52, 0.85));
 			}
 		}
 		.feature-text{
-			margin: .5rem auto;
+			margin: .75rem auto;
 			color: $white;
 			font-size: 1.25rem;
 			font-weight: 600;
 			text-align: center;
+			position: relative;
+			
+			&::after {
+				content: "";
+				position: absolute;
+				left: 50%;
+				bottom: 0;
+				width: 5rem;
+				height: 3px;
+				transform: translate(-50%, .75rem);
+				border-radius: 100%;
+				background: linear-gradient(
+					90deg,
+					transparent 0%,
+					#ffc34d 25%,
+					#fff0a3 50%,
+					#ffc34d 75%,
+					transparent 100%
+				);
+				box-shadow: 0 0 .75rem rgba(255, 187, 52, 0.85);
+			}
 		}	
 	}
 }
 .test-exam{
-	/*background-attachment: fixed;
-	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2000 1500'%3E%3C!-- https://www.svgbackgrounds.com/set/free-svg-backgrounds-and-patterns/ --%3E%3Crect fill='%23ffffff' width='2000' height='1500'/%3E%3Cdefs%3E%3Crect stroke='%23ffffff' stroke-width='0.7' width='1' height='1' id='s'/%3E%3Cpattern id='a' width='3' height='3' patternUnits='userSpaceOnUse' patternTransform='scale(50) translate(-980 -735)'%3E%3Cuse fill='%23fcfcfc' href='%23s' y='2'/%3E%3Cuse fill='%23fcfcfc' href='%23s' x='1' y='2'/%3E%3Cuse fill='%23fafafa' href='%23s' x='2' y='2'/%3E%3Cuse fill='%23fafafa' href='%23s'/%3E%3Cuse fill='%23f7f7f7' href='%23s' x='2'/%3E%3Cuse fill='%23f7f7f7' href='%23s' x='1' y='1'/%3E%3C/pattern%3E%3Cpattern id='b' width='7' height='11' patternUnits='userSpaceOnUse' patternTransform='scale(50) translate(-980 -735)'%3E%3Cg fill='%23f5f5f5'%3E%3Cuse href='%23s'/%3E%3Cuse href='%23s' y='5' /%3E%3Cuse href='%23s' x='1' y='10'/%3E%3Cuse href='%23s' x='2' y='1'/%3E%3Cuse href='%23s' x='2' y='4'/%3E%3Cuse href='%23s' x='3' y='8'/%3E%3Cuse href='%23s' x='4' y='3'/%3E%3Cuse href='%23s' x='4' y='7'/%3E%3Cuse href='%23s' x='5' y='2'/%3E%3Cuse href='%23s' x='5' y='6'/%3E%3Cuse href='%23s' x='6' y='9'/%3E%3C/g%3E%3C/pattern%3E%3Cpattern id='h' width='5' height='13' patternUnits='userSpaceOnUse' patternTransform='scale(50) translate(-980 -735)'%3E%3Cg fill='%23f5f5f5'%3E%3Cuse href='%23s' y='5'/%3E%3Cuse href='%23s' y='8'/%3E%3Cuse href='%23s' x='1' y='1'/%3E%3Cuse href='%23s' x='1' y='9'/%3E%3Cuse href='%23s' x='1' y='12'/%3E%3Cuse href='%23s' x='2'/%3E%3Cuse href='%23s' x='2' y='4'/%3E%3Cuse href='%23s' x='3' y='2'/%3E%3Cuse href='%23s' x='3' y='6'/%3E%3Cuse href='%23s' x='3' y='11'/%3E%3Cuse href='%23s' x='4' y='3'/%3E%3Cuse href='%23s' x='4' y='7'/%3E%3Cuse href='%23s' x='4' y='10'/%3E%3C/g%3E%3C/pattern%3E%3Cpattern id='c' width='17' height='13' patternUnits='userSpaceOnUse' patternTransform='scale(50) translate(-980 -735)'%3E%3Cg fill='%23f2f2f2'%3E%3Cuse href='%23s' y='11'/%3E%3Cuse href='%23s' x='2' y='9'/%3E%3Cuse href='%23s' x='5' y='12'/%3E%3Cuse href='%23s' x='9' y='4'/%3E%3Cuse href='%23s' x='12' y='1'/%3E%3Cuse href='%23s' x='16' y='6'/%3E%3C/g%3E%3C/pattern%3E%3Cpattern id='d' width='19' height='17' patternUnits='userSpaceOnUse' patternTransform='scale(50) translate(-980 -735)'%3E%3Cg fill='%23ffffff'%3E%3Cuse href='%23s' y='9'/%3E%3Cuse href='%23s' x='16' y='5'/%3E%3Cuse href='%23s' x='14' y='2'/%3E%3Cuse href='%23s' x='11' y='11'/%3E%3Cuse href='%23s' x='6' y='14'/%3E%3C/g%3E%3Cg fill='%23efefef'%3E%3Cuse href='%23s' x='3' y='13'/%3E%3Cuse href='%23s' x='9' y='7'/%3E%3Cuse href='%23s' x='13' y='10'/%3E%3Cuse href='%23s' x='15' y='4'/%3E%3Cuse href='%23s' x='18' y='1'/%3E%3C/g%3E%3C/pattern%3E%3Cpattern id='e' width='47' height='53' patternUnits='userSpaceOnUse' patternTransform='scale(50) translate(-980 -735)'%3E%3Cg fill='%23FFFFFF'%3E%3Cuse href='%23s' x='2' y='5'/%3E%3Cuse href='%23s' x='16' y='38'/%3E%3Cuse href='%23s' x='46' y='42'/%3E%3Cuse href='%23s' x='29' y='20'/%3E%3C/g%3E%3C/pattern%3E%3Cpattern id='f' width='59' height='71' patternUnits='userSpaceOnUse' patternTransform='scale(50) translate(-980 -735)'%3E%3Cg fill='%23FFFFFF'%3E%3Cuse href='%23s' x='33' y='13'/%3E%3Cuse href='%23s' x='27' y='54'/%3E%3Cuse href='%23s' x='55' y='55'/%3E%3C/g%3E%3C/pattern%3E%3Cpattern id='g' width='139' height='97' patternUnits='userSpaceOnUse' patternTransform='scale(50) translate(-980 -735)'%3E%3Cg fill='%23FFFFFF'%3E%3Cuse href='%23s' x='11' y='8'/%3E%3Cuse href='%23s' x='51' y='13'/%3E%3Cuse href='%23s' x='17' y='73'/%3E%3Cuse href='%23s' x='99' y='57'/%3E%3C/g%3E%3C/pattern%3E%3C/defs%3E%3Crect fill='url(%23a)' width='100%25' height='100%25'/%3E%3Crect fill='url(%23b)' width='100%25' height='100%25'/%3E%3Crect fill='url(%23h)' width='100%25' height='100%25'/%3E%3Crect fill='url(%23c)' width='100%25' height='100%25'/%3E%3Crect fill='url(%23d)' width='100%25' height='100%25'/%3E%3Crect fill='url(%23e)' width='100%25' height='100%25'/%3E%3Crect fill='url(%23f)' width='100%25' height='100%25'/%3E%3Crect fill='url(%23g)' width='100%25' height='100%25'/%3E%3C/svg%3E");*/
-	padding-top: map-get($spacers, 7);
-	padding-bottom: map-get($spacers, 7);
+	margin-bottom: map-get($spacers, 4);
 	.test-exam-title{
 		font-weight: $font-weight-bold;
 		font-size: $h1-font-size; 
@@ -68,13 +120,14 @@
 		color: $secondary;
 		margin-bottom: map-get($spacers, 7);
 	}
-	
 	.exam-item{
 		.exam-body{
 			padding: map-get($spacers, 4);
+			border: 1px solid rgba($border-color, .25);
 			border-radius: $border-radius-xl;
 			box-shadow: $box-shadow-sm;
-			background-color: $white;
+			background-color: rgba($white, .75);
+			box-shadow: $card-box-shadow;
 		}
 		.exam-title{ 
 			display: flex;
@@ -91,7 +144,7 @@
 				position: absolute;
 				bottom: -.75rem;
 				left: 0;
-				background-color: rgba($primary, .25);
+				background: linear-gradient(to right, rgba($border-color, 1) 0%, transparent 75%); 
 			}
 			.exam-name{
 				small{
@@ -108,14 +161,14 @@
 	
 	.exam-item.TA{
 		.exam-body{
-			background-color: tint-color(mix($TA-light-color, $secondary, 50%), 80%);
+			border-color: rgba($TA-light-color, .25);
 		}
 		.exam-title{
 			color: $TA-color;
+			&::after{
+				background: linear-gradient(to right, rgba($TA-light-color, .25) 0%, transparent 75%); 
+			}
 			.exam-name{
-				&::after{
-					background: linear-gradient(to right, $TA-color 0%, $TA-light-color 75%, transparent 100%);
-				}
 				small{
 					color: $TA-light-color;	
 				}
@@ -124,19 +177,55 @@
 	}
 	.exam-item.TI{
 		.exam-body{
-			background-color: tint-color(mix($TI-light-color, $secondary, 50%), 80%);
+			border-color: rgba($TI-light-color, .25);
 		}
 		.exam-title{
 			color: $TI-color;
 			&::after{
-				background: linear-gradient(to right, $TI-color 0%, $TI-light-color 75%, transparent 100%);
+				background: linear-gradient(to right, rgba($TI-light-color, .25) 0%, transparent 75%); 
 			}
 			.exam-name{
 				small{
 					color: $TI-light-color;	
 				}
 			}
-		}	
+		}
 	}
 }
 
+
+.test-modal{
+	.modal-title{ 
+		position: relative;
+		padding-left: 7rem;
+		.modal-title-img{ 
+			width: auto;
+   	 	height: calc(100% + 1rem + 1rem);
+    	position: absolute;
+    	z-index: 2;
+   	  transform: translate(calc(-100% - .5rem), calc(19 / 160 * 100% * -1));
+		}
+	}
+}
+
+
+
+
+
+//testSchedule.html
+.testSchedule-modal {
+	.modal-title{ 
+		position: relative;
+		padding-left: 7rem;
+		.modal-title-img{ 
+			width: auto;
+   	 	height: calc(100% + 1rem + 1rem);
+    	position: absolute;
+    	z-index: 2;
+   	  transform: translate(calc(-100% - .5rem), calc(19 / 160 * 100% * -1));
+		}
+	}
+	.modal-body{
+		padding-top: $modal-inner-padding*1.5;
+	}
+}
