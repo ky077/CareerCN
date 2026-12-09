@@ -1,15 +1,6 @@
 .explore{
 	.page-header{ 
 		&::before{  
-			content: "";
-			display: block;
-			width: 100%;
-			height: 100%;
-			position: absolute;
-			top: 0;
-			left: 0;
-			right: 0;
-			bottom: 0;
 			background-image: url("../img/explore/boy.png"), url("../img/explore/girl.png"),
 									      url("../img/explore/bg-top.png"), url("../img/explore/bg-bottom.png");
 			background-repeat: no-repeat;
@@ -61,13 +52,6 @@
 				margin-left: .75rem;	
 			}		
 		}
-		>[class*="container"]{
-			position: relative;
-			z-index: 1;
-		}
-	}
-	.page-content{ 
-		
 	}
 }
 .explore-search{ 

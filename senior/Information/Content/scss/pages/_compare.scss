@@ -1,0 +1,194 @@
+.compare{
+	.compare-items{
+		padding-top: $card-spacer-y;
+		padding-bottom: $card-spacer-y;
+		margin-top: 1.5rem;
+		.row{
+			margin-right: 1.5rem; //--bs-card-spacer-x
+    	margin-left: 1.5rem;  //--bs-card-spacer-x
+		}
+	}
+	.compare-result{
+		h2{
+				display: flex;
+				flex-wrap: wrap;
+				justify-content: space-between;
+				align-items: center;
+				color: $secondary;
+				border-bottom: 1px solid $secondary-100;
+				padding-bottom: .5rem;
+				margin-bottom: 0;
+				font-weight: $font-weight-medium;
+				small{
+					font-size: .9rem;
+					color: $secondary;
+					font-weight: 400;
+					img{
+						width: auto;
+						height: 1em;
+						margin-right: .25rem;
+					}
+				}
+			}
+		h2[data-bs-toggle="collapse"]{
+				opacity: .5;
+				&:hover{
+					opacity: 1.0;	
+				}
+				&::after{
+					content: "";
+					display: inline-block;
+					width: $accordion-icon-width;
+					height: $accordion-icon-width;
+					background-image: escape-svg(url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='#{$secondary}' stroke-linecap='round' stroke-linejoin='round'><path d='M2 5L8 11L14 5'/></svg>"));
+					background-repeat: no-repeat;
+					background-size: $accordion-icon-width;
+					transition: $accordion-icon-transition;
+				}
+			}
+		h2[data-bs-toggle="collapse"][aria-expanded="true"]{
+				opacity: 1.0;
+				&::after{
+					transform: $accordion-icon-transform;
+					transition: $accordion-icon-transition;
+				}
+			}	
+		
+		.card{
+			--bs-card-border-width: 0;
+			--bs-card-border-radius: var(--bs-border-radius-xl);
+			--bs-card-spacer-x: 1.5rem;
+			--bs-card-cap-padding-x: 1.5rem;
+			//box-shadow: $card-box-shadow;
+			margin-bottom: map-get($spacers, 4);
+			.row{
+				margin-right: 0;
+				margin-left: 0;
+				[class*="col"]{
+					border: 1px solid $secondary-100;
+					margin-top: -1px;
+					margin-left: -1px;	
+				}
+				.col-1{
+					display: flex;
+					justify-content: center;
+					align-items: center;
+					&:first-child{
+						-webkit-writing-mode: vertical-lr;
+								   writing-mode: vertical-lr;
+						@media screen and (min-width: 1200px) {
+						-webkit-writing-mode: horizontal-tb;
+								 writing-mode: horizontal-tb;	
+						}
+					}
+				}
+				.col{
+					text-align: center;
+					padding-top: 1.5rem;
+					padding-bottom: 1.5rem;
+				}
+			}
+		}
+		
+		//比较结果
+		.compare-result-my{
+			.metric{
+				img{
+					width: 80px;
+					height: auto;
+					filter: grayscale(1) opacity(.25);
+				}
+				&.compare-match{
+					img{
+						filter: grayscale(0);
+					}
+					&::before, &::after{ 
+						display: none;
+					}
+				}
+			}
+		}
+		
+		[class*="-symbol"]{
+			margin-left: .5rem;
+			margin-right: .5rem;
+			&.compare-match{	
+				position: relative;
+				&::before{
+					content: "";
+					display: block;
+					width: 2rem;
+					height: 2rem;
+					position: absolute;
+					bottom: 0;
+					right: 0;
+					background-image: url("../img/logo-icon.svg");
+					background-repeat: no-repeat;
+					background-position: center;
+					background-size: contain;
+					transform: translate(35%, 35%);
+				}
+			}
+		}
+	}
+	
+	
+}
+.compare-items {
+	&.sticky-top{
+
+	}
+}
+.compare-result{
+
+	
+	
+	/*[class*="col"]{
+		text-align: center;
+		border: 1px solid $border-color;
+	}	*/
+
+
+	/*.metric{
+		
+	}*/
+
+	//比较结果
+/*	.compare-result-my{
+		justify-content: center;
+		align-items: stretch;
+		&.row{
+			&:nth-of-type(1){
+				margin-top: -1rem;	
+				[class*="col"]{
+					border-top-color: transparent;	
+				}
+			}
+			&:last-child{
+				margin-bottom: 3rem;	
+			}
+		}
+		[class*="col"]{
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			&:first-child{
+				-webkit-writing-mode: vertical-lr;
+						writing-mode: vertical-lr;
+				@media screen and (min-width: 1200px) {
+				-webkit-writing-mode: horizontal-tb;
+						writing-mode: horizontal-tb;	
+				}
+			}
+		}
+		
+	}*/
+}
+.compare-items, .compare-result{ //<576 隱藏第三個比較
+	.row [class*="col"]:nth-child(4n){
+		display: none;
+		@media screen and (min-width: 576px) {
+		display: block;	
+		}
+	}
+}

@@ -32,6 +32,36 @@ function navActive(page){
 }
 
 
+//收合特效
+function collectAn(fromEl, toEl){ 
+	let clone = fromEl.clone().css({
+						'position': 'absolute', 
+						'top':      fromEl.offset().top, 
+						'left':     fromEl.offset().left, 
+						'width':    fromEl.width(),
+						'height':   fromEl.height(),
+						'z-index':  999999999
+					});
+	
+	let box_top = toEl.offset().top;
+	let box_left = toEl.offset().left;
+	
+	
+	clone.appendTo('body').animate({
+		'top':     box_top, 
+		'left':    box_left, 
+		'width':   20, 
+		height:    'auto' 
+	}, 
+	{
+		duration: 500, 
+		complete: function(){ 
+			clone.remove();
+		} 
+	}); 
+}
+
+
 //alertModal 警報視窗 (無右上X，不可點黑處關閉)  [sm|md|lg|xl]
 function alertModalDOM(html, size='md', btnOkText='Ok'){
     $('body').append(`<div class="modal fade" id="alertModal" tabindex="-1" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">

@@ -55,7 +55,7 @@
   <main class="explore3" data-disc-code="03">
     <!-- page-header Start -->
     <div class="container-fluid page-header">
-      <div class="container">
+      <div class="container-xl">
         <nav aria-label="breadcrumb">
           <ol class="breadcrumb">
             <li class="breadcrumb-item">
@@ -67,7 +67,7 @@
             <li class="breadcrumb-item active" aria-current="page">法学</li>
           </ol>
         </nav>
-        <h2 class="page-header-title">法学 <small class="page-header-code">03</small>
+        <h2 class="page-header-title">法学 <small class="page-header-code">03</small><span class="text-danger">待修改</span>
           <a href="explore.html" class="icon-link icon-link-hover page-header-back"><i class="bi bi-arrow-left me-1"></i>返回探索学科专业</a>
         </h2>
       </div>
@@ -76,7 +76,7 @@
     
     <!-- Content Start -->
     <div class="page-content">
-      <div class="container">
+      <div class="container-xl">
         <div class="row justify-content-center gx-5">
           <div class="col-xl-3">
             <div class="explore-slider sticky-xl-top">
@@ -351,230 +351,11 @@ $(document).ready(function () {
 	//nav當前頁active
 	navActive('explore');
 
-	//預設[選擇學類]disabled
-	$('[data-bs-target="#modalCate"]').prop('disabled', true);	
-
-	//modal選擇學門
-	$('#modalDisc .item a').click(function(){ 
-		var selectHTML = $(this).html();								  
-
-		//關閉modal
-		$('#modalDisc').modal('hide');
-
-		//更新[選擇學門]按鈕
-		$('[data-bs-target="#modalDisc"]:first-child').html( selectHTML );
-
-		//解除[選擇學類]disabled
-		$('[data-bs-target="#modalCate"]').prop('disabled', false);	
-	});	
-	
-	//modal選擇學類
-	$('#modalCate .item a').click(function(){ 
-		var selectHTML = $(this).html();								  
-
-		//關閉modal
-		$('#modalCate').modal('hide');
-
-		//更新[選擇學類]按鈕
-		$('[data-bs-target="#modalCate"]:first-child').html( selectHTML );
-
-		//顯示(並更新)學系頁籤
-		//do something...
-		$('.explore-tab-dept').show();
-
-		//滑動到學系頁籤
-		$('html, body').animate({
-			scrollTop: $('.explore-tab-dept').offset().top - $('header nav').outerHeight()
-		}, 500);
-	});	
-
-	//點選學系頁籤項目
-	$('#deptCarousel .item a').click(function() {
-		//顯示學類內文
-		$('#departmentContent').slideDown(function(){
-			//執行 Isotope 排序							  
-			$grid.isotope('layout');								  
-		});
-
-		//滑動到學類內文
-		$('html, body').animate({
-			scrollTop: $('#departmentContent').offset().top - $('header nav').outerHeight()
-		}, 500);
-		
-		//explore-slider [加入/取消最愛]位置
-		sliderToolPosition();
-	});	
-	
-	//URL參數存在時，展開內容
-	var searchParams = new URLSearchParams(document.location.search); 
-	if (searchParams.has('dept')) {
-		var dept = searchParams.get('dept');  
-		
-		//顯示[選擇學門]按鈕
-		$('[data-bs-target="#modalDisc"]:first-child').html(`<div class="academic-img"><img src="Content/img/discipline/1.png" alt="教育學門圖片"></div>
-                <div class="academic-name">教育</div>`);
-		
-		//更新[選擇學類]按鈕
-		$('[data-bs-target="#modalCate"]:first-child').html(`<div class="academic-img"><img src="Content/img/category/3.png" alt="特殊教育學類圖片"></div>
-                <div class="academic-name">特殊教育學類</div>`);
-		//解除[選擇學類]disabled
-		$('[data-bs-target="#modalCate"]').prop('disabled', false);	
-		
-		//顯示學系頁籤
-		$('.explore-tab-department').show();
-		
-		//demo
-		$('#deptCarousel .item:first-child a').trigger('click');
-	}
-});	
-</script>
-<script>
-//甜甜圈圖表	
-const ctx = document.getElementById('shchoolChart');
-const doughnutChart = new Chart(ctx, {
-	type: 'doughnut',
-	data: {
-		labels:  ['北部', '中部', '南部', '東部', '離島'],
-		datasets: [{
-			label: '科系',
-			data: [
-				{ num: 6, filterValue: '.northern' },
-				{ num: 3, filterValue: '.central' },
-				{ num: 4, filterValue: '.southern' },
-				{ num: 2, filterValue: '.eastern' },
-				{ num: 0, filterValue: '.outlying' },
-			], 
-			backgroundColor: ['#cca688', '#bb8861', '#88552e', '#664022', '#442a17'],
-			borderColor: ['#cca688', '#bb8861', '#88552e', '#664022', '#442a17'],
-			borderWidth: 0,
-			borderRadius: 0,
-            hoverBorderWidth: 20,
-			hoverBorderRadius: 2,
-			circumference: 180,
-		}]
-	},
-	options: {
-		plugins: {
-			legend: {
-				display: false,
-			},
-			title: {
-				display: false,
-			},
-			tooltip: {
-				displayColors: false,
-				callbacks: {
-					title: function() {
-						return null;
-					},
-					label: function(context) {
-						return context.label + ': ' + context.formattedValue + '所';
-					}
-				},
-			},
-		},
-		parsing: {
-			key: 'num'	
-		},
-		onHover: function (e) {
-          e.native.target.style.cursor = 'pointer';
-        },
-	},
-});
-	
-//初始isotope排序
-var currentFilter = ':not(.none)';	//除了無資料td，其他都顯示
-var $grid = $('.school-filter-table tbody').isotope({
-	itemSelector: 'tr',
-	layoutMode: 'fitRows',
-	filter: currentFilter, 
-});	
-	
-//按鈕顯示各區數量
-updateFilterCounts();
-function updateFilterCounts()  {
-  var itemElems = $grid.isotope('getFilteredItemElements');
-  var $itemElems = $( itemElems );
-	
-  $('.school-filter-btn button').each( function( i, button ) {
-    var $button = $( button );
-    var filterValue = $button.attr('data-filter');
-    if ( !filterValue ) {
-      return;
-    }
-    var count = $itemElems.filter( filterValue ).length;
-    $button.find('label').text( count );
-  });
-}	
-	
-//isotope 完成排序
-$grid.on( 'arrangeComplete', function( event, filteredItems ) {   console.log('arrangeComplete');
-	//區按鈕 active														   
-	$('.school-filter-btn button').removeClass('active');
-    $('.school-filter-btn button[data-filter="' + currentFilter + '"]').addClass('active');
-		
-	//無資料														   
-	if( filteredItems.length === 0){
-		$grid.isotope({
-			filter: '.none'
-		});   
-	} 	
-															   
-	// 更新 Chart.js 圖表 
-	const dataset = doughnutChart.data.datasets[0];
-	const dataIndex = dataset.data.findIndex(data => data.filterValue === currentFilter); 
-	   if (dataIndex >= 0) {
-		   doughnutChart.data.datasets[0].borderWidth = dataset.data.map((data, index) => { 
-			   return index === dataIndex ? dataset.hoverBorderWidth : 0; }); 
-		   doughnutChart.data.datasets[0].borderRadius = dataset.data.map((data, index) => { 
-			   return index === dataIndex ? dataset.hoverBorderRadius : 0; }); 
-		   doughnutChart.tooltip.setActiveElements([{ datasetIndex: 0, index: dataIndex }]); 
-	   } else {
-		   doughnutChart.data.datasets[0].borderWidth = dataset.data.map(() => 0); doughnutChart.data.datasets[0].borderRadius = dataset.data.map(() => 0); doughnutChart.tooltip.setActiveElements([]); 
-	   } 
-		doughnutChart.update('none');							   
-}); 
-	
-//點各區按鈕	
-$('.school-filter-btn').on( 'click', 'button', function( event ) { 
-	var $button = $( event.currentTarget );
-	var filterValue = $button.attr('data-filter');
-	
-	currentFilter = filterValue;
-
-	$grid.isotope({ 
-		filter: filterValue 
+	//load 比較清單
+	$.get('compareList.html', function(data) {
+		$('body').append(data);
 	});
 });	
-	
-//點擊甜甜圈圖表		
-ctx.onclick	= pieLink;	
-	
-//點擊甜甜圈圖表	
-function pieLink(click){
-	const clickInfo = doughnutChart.getElementsAtEventForMode( click , 'nearest', {intersect: true}, true); 
-	
-	if(clickInfo.length){
-		const pieSlice = clickInfo[0];
-		const datasetIndex = pieSlice.datasetIndex; 
-		const dataIndex = pieSlice.index;
-		
-		//同步顯示表格isotope
-		const filterValue = doughnutChart.data.datasets[pieSlice.datasetIndex].data[pieSlice.index].filterValue; 
-		$grid.isotope({ 
-			filter: filterValue 
-		});
-		currentFilter = filterValue;
-	}
-}	
-	
-function filterNone(filterValue) {
-	if($(filterValue).length == 0){
-		$('.school-table tbody').append('<tr class="none"><td colspan="2">無資料</td></tr>');
-	}else{
-		$('.school-table tbody tr.none').remove();
-	}
-}	
 </script>
 </body>
 </html>

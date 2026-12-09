@@ -214,13 +214,13 @@
 							}
 						}
 					}
-					&:nth-child(1) > a:before { 
+					&:nth-child(1) > a::before { 
 						background: $orange;
 					}
-					&:nth-child(2) > a:before { 
+					&:nth-child(2) > a::before { 
 						background: $orange-300;
 					}
-					&:nth-child(3) > a:before { 
+					&:nth-child(3) > a::before { 
 						background: $yellow;
 					}
 				}

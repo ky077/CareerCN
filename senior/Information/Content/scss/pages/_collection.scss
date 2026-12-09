@@ -1,27 +1,84 @@
 .collection{
-	/*.page-header{ 
-		position: relative;
-			&::after{  
-			content: "";
-			display: block;
-			width: 100%;
-			height: 100%;
-			position: absolute;
-			top: 0;
-			left: 0;
-			right: 0;
-			bottom: 0;
-			background-image: url("../img/explore/bg-cover.png");
+	$collection-nav-height: calc(1rem + 2rem + #{$nav-link-padding-y}*2 + 2px);
+	.page-header{ 
+		$collection-header-pb: calc(#{map-get($spacers, 7)} + #{$collection-nav-height});
+		$collection-header-height: calc(100% - #{$collection-nav-height});
+		padding-bottom: $collection-header-pb;
+		&::before{  
+			background-image: url("../img/collection/banner-file.png"), 
+											  url("../img/collection/banner-IP.png"), 
+										 	  url("../img/collection/banner-bg.png");
 			background-repeat: no-repeat;
-			background-size: 100% auto;
-			background-position: center bottom;
+			background-size: 20% auto, 
+											 30% auto, 
+											 100% auto;
+			background-position: left  $spacer*.5 bottom calc(#{$collection-nav-height} + #{$spacer}*.5), 
+													 right $spacer*.5 bottom calc(#{$collection-nav-height} - #{$spacer}*.5), 
+													 center top;
+			@media screen and (min-width: 576px) {
+			background-position: left  $spacer top calc(#{$collection-header-height}*.5), 
+													 right $spacer bottom calc(#{$collection-nav-height} - #{$spacer}*.5),
+													 center top;
+			}
+			@media screen and (min-width: 768px) {
+			background-size: auto calc(#{$collection-header-height}*.9), 
+											 auto calc(#{$collection-header-height}*1), 
+											 100% auto;	
+			background-position: left  5% top calc(#{$collection-header-height}*.5), 
+													 right 5% bottom calc(#{$collection-nav-height} - #{$spacer}*.5), 
+													 center top;		
+			}
+			@media screen and (min-width: 992px) {
+			background-position: left  5% top calc(#{$collection-header-height}*.5), 
+													 right 5% bottom calc(#{$collection-nav-height} - #{$spacer}), 
+													 center top;	
+			}
+			@media screen and (min-width: 1680px) {
+			@each $breakpoint, $width in $container-max-widths {
+				@include media-breakpoint-up($breakpoint) {
+					background-position:
+						left  calc(100% - #{$width}) bottom calc(#{$collection-nav-height} + #{$spacer}*.5),
+						right calc(100% - #{$width}) bottom calc(#{$collection-nav-height} - #{$spacer}),
+						center top;
+				}
+			}	
+			}
 		}
-	}*/
+	}
+	.page-content{
+		padding-top: 0;
+	}
+
+	.isotope-list-none{
+		font-size: 1.25rem;
+		text-align: center;
+	}
 }
 .collection-nav{
-  font-size: $font-size-lg;
-	margin-top: map-get($spacers, 5);
-	margin-bottom: map-get($spacers, 5);
+	display: flex;
+  margin-top: calc((.5rem*2 + 2rem + #{$nav-link-padding-y}*2 + 2px)*-1);
+	position: relative;
+	&::before, &::after { 
+		content: "";
+		display: block;
+		flex: 1;
+		background-image: url("data:image/svg+xml,%3Csvg id='nav-curve' xmlns='http://www.w3.org/2000/svg' version='1.1' viewBox='0 0 248 82.5'%3E %3C!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84) --%3E %3Cdefs%3E %3Cstyle%3E .st0 %7B fill: %23e6f3fb; %7D %3C/style%3E %3C/defs%3E %3Cpath class='st0' d='M0,82.5h248V0h-13s-51,.9-101.5,41.7C82.9,82.5,0,82.5,0,82.5Z'/%3E %3C/svg%3E");
+		background-size: cover;
+		background-repeat: no-repeat;
+		background-position: right center;
+	}
+	&::after { 
+		transform: rotateY(180deg);
+	}
+	>[class*="container"]{
+		background-color: tint-color($cyan, 90%);
+		box-shadow: 2px 0 tint-color($cyan, 90%), -2px 0 tint-color($cyan, 90%);
+		padding-top: .5rem;
+	  padding-bottom: .5rem;	
+	}
+  .nav{
+		font-size: $font-size-lg;
+	}
 	.nav-link{
 		color: $body-secondary-color;
 		i{
@@ -33,46 +90,48 @@
 			background-color: rgba($body-secondary-color, .05);
 			border-radius: $border-radius;
 			font-size: $font-size-base;
-			margin-right: .25rem;
 			line-height: 1;
+			margin-right: .25rem;
 		}
 	}
 	.nav-link:hover{
 		color: $body-color;
 	}
 	.nav-link.active {
-		border-bottom: 2px solid $primary;
-		color: $primary;
+		border-bottom: 2px solid $secondary;
+		color: $secondary;
 		i{
-			background-color: $primary;
+			background-color: $secondary;
+			box-shadow: 0 .5rem 1rem rgba($secondary, .15);
 			color: $white;
-			box-shadow: 0 .5rem 1rem rgba($primary, .15);
 		}
 	}
 }
 
 .collection-search{
+	background-color: $white;	
+	border-radius: $border-radius-xl;
+	box-shadow: $card-box-shadow;
 	margin-top: map-get($spacers, 5);
 	margin-bottom: map-get($spacers, 5);
-	background-color: $body-secondary-bg;	
-	border-radius: $border-radius;
 	padding: $grid-gutter-width*.5;
 	.collection-search-title{
+		color: $body-tertiary-color;	
 		font-size: $font-size-base;
 		margin-bottom: 0;
-		color: $body-tertiary-color;	
 		padding: $nav-link-padding-y $nav-link-padding-x;
 	}
 	.nav-link{
+		padding: $nav-link-padding-y*.5 $nav-link-padding-x;
+		border-radius: $border-radius-pill;
 		color: $body-secondary-color;
-		border-radius: $border-radius;
 	}
 	.nav-link:hover{
 		color: $secondary;
 	}
 	.nav-link.active{
-		background-color: $white;
-		color: $secondary;
+		background-color: $secondary;
+		color: $white;
 	}
 	
 }
@@ -82,12 +141,15 @@
 	--bs-card-border-radius: var(--bs-border-radius-xl);
 	--bs-card-spacer-x: 1.5rem;
 	--bs-card-cap-padding-x: 1.5rem;
+	box-shadow: $card-box-shadow;
+	margin-bottom: map-get($spacers, 4);
+	overflow: hidden;
+	border-color: transparent;
 	.card-body{
 		display: flex;
 		flex-direction: row;
 		align-items: center;
 		gap: $card-spacer-x;
-
 		.card-icon{
 			width: 3rem;
 			height: 3rem;
@@ -113,86 +175,101 @@
 			}
 		}
 		.card-title {
-			font-size: $h5-font-size;
-			line-height: $line-height-base;
-			margin: 0;
-			display: flex;
-			align-items: center;
+			flex: 1;
+			margin-bottom: 0;
+			.card-type{
+				color: $body-secondary-color;	
+				font-size: $sub-sup-font-size;
+			}
 			.card-label{
-				flex: 1;
+				display: inline;
+				font-size: $h5-font-size;
+				margin-bottom: 0;
 			}
 			.card-code{
 				color: $body-tertiary-color;
 				font-size: $h7-font-size;
-				margin-left: .5rem;
+				margin-left: .25rem;
 			}
 		}
-		.card-intro{
+		.card-go-intro{
 			color: $color;
 			font-size: $h7-font-size;
 			font-weight: 300;
-			border: 1px solid $color;
-			border-radius: $border-radius-pill;
-			padding: $input-btn-padding-y $input-btn-padding-x-lg;
-			margin-left: auto;
 			&:hover{
-				color: $white;
-				border-color: $color;
-				background-color: $color;	
+				color: shade-color($color, 20%);
 			}
 		}	
+		.card-tool{
+			display: flex;
+			flex-direction: column;
+			
+		}
 	}	
-	.card-footer{
-		background-color: tint-color($color, 95%);
-		.card-intro{
-			color: $body-secondary-color;
-			font-size: $font-size-sm;
-			&:hover{
-				color: $color;	
-			}
+}
+
+.collection-card[data-disc-code="01"], .collection-card[data-major-code^="01"] {///* 哲學 */
+	@include collectionCardStyle($disc-01-color, $disc-01-icon);
+}
+.collection-card[data-disc-code="02"], .collection-card[data-major-code^="02"]  {///* 經濟 */
+	@include collectionCardStyle($disc-02-color, $disc-02-icon);
+}
+.collection-card[data-disc-code="03"], .collection-card[data-major-code^="03"]  {///* 法學 */
+	@include collectionCardStyle($disc-03-color, $disc-03-icon);
+}
+.collection-card[data-disc-code="04"], .collection-card[data-major-code^="04"]  {///* 教育 */
+	@include collectionCardStyle($disc-04-color, $disc-04-icon);
+}
+.collection-card[data-disc-code="05"], .collection-card[data-major-code^="05"]  {///* 文學 */
+	@include collectionCardStyle($disc-05-color, $disc-05-icon);
+}
+.collection-card[data-disc-code="06"], .collection-card[data-major-code^="06"]  {///* 歷史 */
+	@include collectionCardStyle($disc-06-color, $disc-06-icon);
+}
+.collection-card[data-disc-code="07"], .collection-card[data-major-code^="07"]  {//* 理學 */
+	@include collectionCardStyle($disc-07-color, $disc-07-icon);
+}
+.collection-card[data-disc-code="08"], .collection-card[data-major-code^="08"]  {///* 工學 */
+	@include collectionCardStyle($disc-08-color, $disc-08-icon);
+}
+.collection-card[data-disc-code="09"], .collection-card[data-major-code^="09"]  {///* 農學 */
+	@include collectionCardStyle($disc-09-color, $disc-09-icon);
+}
+.collection-card[data-disc-code="10"], .collection-card[data-major-code^="10"]  {///* 醫學 */
+	@include collectionCardStyle($disc-10-color, $disc-10-icon);
+}
+.collection-card[data-disc-code="12"], .collection-card[data-major-code^="12"]  {///* 管理 */
+	@include collectionCardStyle($disc-12-color, $disc-12-icon);
+}
+.collection-card[data-disc-code="13"], .collection-card[data-major-code^="13"]  {///* 藝術 */
+	@include collectionCardStyle($disc-13-color, $disc-13-icon);
+}
+
+.collectionCMP-card{
+	--bs-card-border-radius: var(--bs-border-radius-xl);
+	box-shadow: $card-box-shadow;
+	border-color: transparent;
+	margin-bottom: map-get($spacers, 4);
+	padding: $grid-gutter-width*.5;
+	.collectionCMP-card-title{
+		color: $secondary-800;
+		&::before{
+			content: "\F438";
+			font-family: "bootstrap-icons";
+			margin-right: .125em;
+			vertical-align: middle;
+			color: $secondary-400;
 		}
 	}
-	&:hover{
-		box-shadow: $box-shadow;
+	.collection-card{
+		box-shadow: none;	
+		margin-bottom: 0;
+		.card-body{
+			padding: $card-spacer-y*.5 $card-spacer-x*.5;
+		}
 	}
 }
 
-.collection-card[data-disc-code="01"] {///* 哲學 */
-	@include collectionCardStyle($disc-01-color, $disc-01-icon);
-}
-.collection-card[data-disc-code="02"] {///* 經濟 */
-	@include collectionCardStyle($disc-02-color, $disc-02-icon);
-}
-.collection-card[data-disc-code="03"] {///* 法學 */
-	@include collectionCardStyle($disc-03-color, $disc-03-icon);
-}
-.collection-card[data-disc-code="04"] {///* 教育 */
-	@include collectionCardStyle($disc-04-color, $disc-04-icon);
-}
-.collection-card[data-disc-code="05"] {///* 文學 */
-	@include collectionCardStyle($disc-05-color, $disc-05-icon);
-}
-.collection-card[data-disc-code="06"] {///* 歷史 */
-	@include collectionCardStyle($disc-06-color, $disc-06-icon);
-}
-.collection-card[data-disc-code="07"] {//* 理學 */
-	@include collectionCardStyle($disc-07-color, $disc-07-icon);
-}
-.collection-card[data-disc-code="08"] {///* 工學 */
-	@include collectionCardStyle($disc-08-color, $disc-08-icon);
-}
-.collection-card[data-disc-code="09"] {///* 農學 */
-	@include collectionCardStyle($disc-09-color, $disc-09-icon);
-}
-.collection-card[data-disc-code="10"] {///* 醫學 */
-	@include collectionCardStyle($disc-10-color, $disc-10-icon);
-}
-.collection-card[data-disc-code="12"] {///* 管理 */
-	@include collectionCardStyle($disc-12-color, $disc-12-icon);
-}
-.collection-card[data-disc-code="13"] {///* 藝術 */
-	@include collectionCardStyle($disc-13-color, $disc-13-icon);
-}
 
 
 

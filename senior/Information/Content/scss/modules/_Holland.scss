@@ -1,0 +1,63 @@
+$Holland-color:		   #0039ac;
+$Holland-light-color: #00bbff;
+
+$Holland-A-color: #006d86; //艺术
+$Holland-C-color: #953790; //常规
+$Holland-E-color: #009a43; //企业
+$Holland-I-color: #ea791c; //研究
+$Holland-R-color: #e44283; //现实
+$Holland-S-color: #006cba; //社会
+
+$Holland-icon-width: 3.5rem;
+
+@mixin HollandsymbolStyles($color, $get-path) {  
+  //.Hollan-symbol{
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	filter: drop-shadow($box-shadow-sm);
+	.symbol-text{ 
+		color: $color;
+		font-size: $font-size-base;
+		line-height: 1;
+		margin-bottom: .5rem;
+	}	
+	&::after{ 
+		content: "";
+		display: block;
+		width: $Holland-icon-width;
+		height: $Holland-icon-width;
+		background-image: url("../img/Holland/Holland-result-icon-#{$get-path}.png");
+		background-repeat: no-repeat;
+		background-size: 100%;
+		background-position: center;	
+	}
+	
+}
+//艺术
+.Holland-symbol.A {
+  @include HollandsymbolStyles($Holland-A-color, "A");
+	
+}
+//常规
+.Holland-symbol.C {
+  @include HollandsymbolStyles($Holland-C-color, "C");
+}
+//企业
+.Holland-symbol.E {
+  @include HollandsymbolStyles($Holland-E-color, "E");
+}
+//研究
+.Holland-symbol.I {
+  @include HollandsymbolStyles($Holland-I-color, "I");
+}
+//现实
+.Holland-symbol.R {
+  @include HollandsymbolStyles($Holland-R-color, "R");
+}
+//社会
+.Holland-symbol.S {
+  @include HollandsymbolStyles($Holland-S-color, "S");
+}
+

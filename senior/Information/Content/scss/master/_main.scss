@@ -2,27 +2,4 @@ main {
   min-height: calc(100vh - (3.5rem + #{$navbar-brand-padding-y}*2 + #{$navbar-padding-y}*2));
 	display: flex;
   flex-direction: column;
-	.page-content{ 
-		flex: 1;
-		padding-top: map-get($spacers, 4);
-		padding-bottom: map-get($spacers, 4);
-		position: relative;
-		&::before {
-			content: "";
-			display: block;
-			width: 100%;
-			height: 10rem;
-			background: -webkit-linear-gradient(tint-color($cyan, 90%) 0%, transparent 100%);
-			background: -o-linear-gradient(tint-color($cyan, 90%) 0%, transparent 100%);
-			background: linear-gradient(tint-color($cyan, 90%) 0%, transparent 100%);
-			position: absolute;
-			top: 0;
-			left: 0;
-			right: 0;
-		}
-		> div {
-			position: relative;
-			z-index: 1;
-		}
-	}
 }

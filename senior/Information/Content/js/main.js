@@ -124,5 +124,51 @@
 					$('#modal-testSchedule').modal('show');
 			}
 	});
+	
+		//[加入/取消最愛]點擊
+	$('.btn-favorite').click(function(){
+		$(this).toggleClass('active'); 
+		
+		if ($(this).hasClass('active')) { 
+			//收合特效
+			collectAn($(this), $('.nav-collection'));
+			
+			setTimeout(function() {
+				//吐司推播通知
+				toastDOM('成功加入最愛。'); 
+			}, 100);
+		} else { 
+			$(this).find('span').text('加入'); 
+			
+			setTimeout(function() {
+				//吐司推播通知
+				toastDOM('已取消最愛。');
+			}, 100);
+		}
+	});
+	
+	//[加入/取消比較]點擊
+	$('.btn-compare').click(function(){
+		$(this).toggleClass('active'); 
+		
+		if ($(this).hasClass('active')) {  
+			$(this).find('span').text('取消'); 
+			
+			//收合特效
+			collectAn($(this), $('.compare-offcanvas'));
+			
+			setTimeout(function() {
+				//吐司推播通知
+				toastDOM('成功加入比較。');
+			}, 100);
+		} else { 
+			$(this).find('span').text('加入'); 
+			
+			setTimeout(function() {
+				//吐司推播通知
+				toastDOM('已取消比較。');
+			}, 100);
+		}
+	});      
 
 })(jQuery);

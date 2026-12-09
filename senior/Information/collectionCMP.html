@@ -45,94 +45,273 @@
 <form>
   <!-- Spinner Start -->
   <div id="spinner" class="show">
-    <div class="spinner-border" role="status">
-      <span class="visually-hidden">加载中...</span>
-    </div>
+    <div class="spinner-border" role="status"> <span class="visually-hidden">加载中...</span> </div>
   </div>
   <!-- Spinner End -->
   
-  <header>
-  </header>
-  <main class="collection">
+  <header> </header>
+  <main class="collection"> 
     <!-- page-header Start -->
     <div class="container-fluid page-header">
-      <div class="container">
+      <div class="container-xl">
         <h2 class="page-header-title wow animate__animated animate__slideInDown">我的收藏</h2>
       </div>
     </div>
-    <!-- page-header End -->
+    <!-- page-header End --> 
     
     <!-- page-content Start -->
-    <div class="page-content">
+    <div class="page-content"> 
       <!-- 頁籤 開始 -->
       <div class="collection-nav">
-        <div class="container">
+        <div class="container-xl">
           <ul class="nav nav-fill justify-content-center">
-            <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="collectionFAV.html"><i class="bi bi-suit-heart"></i>我的最爱</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="collectionHIS.html"><i class="bi bi-clock-history"></i>最近看过</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="collectionCMP.html"><i class="bi bi-intersect"></i>比较列表</a>
-            </li>
+            <li class="nav-item"> <a class="nav-link" href="collectionFAV.html"><i class="bi bi-suit-heart"></i>我的最爱</a> </li>
+            <li class="nav-item"> <a class="nav-link" href="collectionHIS.html"><i class="bi bi-clock-history"></i>最近看过</a> </li>
+            <li class="nav-item"> <a class="nav-link active" aria-current="page" href="collectionCMP.html"><i class="bi bi-intersect"></i>比较列表</a> </li>
           </ul>
         </div>
       </div>
       <!-- 頁籤 結束 -->
-      <!-- 筛选搜尋 start -->
-      <div class="collection-search">
-        <div class="container">
-          <div class="row justify-content-around">
+      <div class="container-xl"> 
+        <!-- 筛选搜尋 開始 -->
+        <div class="collection-search">
+          <div class="row g-2 justify-content-around">
             <div class="col d-flex flex-row align-items-center">
               <h3 class="collection-search-title"><i class="bi bi-funnel"></i>筛选</h3>
-              <ul class="nav justify-content-center">
-                <li class="nav-item">
-                  <a class="nav-link active" aria-current="page" href="#" data-filter="*">全部</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#disc" data-filter=".disc">学科门类</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#major" data-filter=".major">专业</a>
-                </li>
+              <ul class="nav justify-content-center isotope-nav">
+                <li class="nav-item"> <a class="nav-link active" aria-current="page" href="#" data-filter="*">全部</a> </li>
+                <li class="nav-item"> <a class="nav-link" href="#disc" data-filter=".disc">学科门类</a> </li>
+                <li class="nav-item"> <a class="nav-link" href="#major" data-filter=".major">本科专业</a> </li>
               </ul>
             </div>
             <div class="col-12 col-md-5 col-xl-4">
-              <input type="email" class="form-control" id="" placeholder="输入关键词搜寻最爱学科或专业...">
+              <div class="input-group rounded-pill">
+                <input type="text" class="form-control form-search" placeholder="输入关键词搜寻近半年收藏的比较学科或专业..." id="collectionSearch" autocomplete="off">
+                <button class="btn btn-outline-primary bg-transparent btn-clear" type="button" title="清除" style="display: none;"><span class="me-1 visually-hidden">清除</span></button>
+              </div>
             </div>
           </div>
         </div>
+        <!-- 筛选搜尋 結束 --> 
+        <!-- 比較 開始 -->
+        <div class="collection-compare">
+          <div class="row isotope-list"> 
+            <!-- -->
+            <!-- -->
+            <div class="col-12 isotope-item disc">
+              <div class="card collectionCMP-card">
+                <div class="row align-items-center justify-content-center">
+                  <div class="collectionCMP-card-title">学科门类比較</div>
+                  <div class="col-md">
+                    <div class="card collection-card" data-disc-code="04">
+                      <div class="card-body">
+                        <div class="card-icon"></div>
+                        <div class="card-title">
+                          <div class="card-type">学科门类</div>
+                          <div>
+                            <h3 class="card-label">教育学</h3>
+                            <small class="card-code">04</small></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md">
+                    <div class="card collection-card" data-disc-code="13">
+                      <div class="card-body">
+                        <div class="card-icon"></div>
+                        <div class="card-title">
+                          <div class="card-type">学科门类</div>
+                          <div>
+                            <h3 class="card-label">艺术学</h3>
+                            <small class="card-code">13</small></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md">
+                    <div class="card collection-card" data-disc-code="05">
+                      <div class="card-body">
+                        <div class="card-icon"></div>
+                        <div class="card-title">
+                          <div class="card-type">学科门类</div>
+                          <div>
+                            <h3 class="card-label">文学</h3>
+                            <small class="card-code">05</small></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-auto m-auto"> <a class="btn btn-secondary btn-scale rounded-pill px-3" href="compare.html">检视比较<i class="bi bi-arrow-right ms-1"></i></a> </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 isotope-item disc">
+              <div class="card collectionCMP-card">
+                <div class="collectionCMP-card-title">学科门类比較</div>
+                <div class="row align-items-center justify-content-center">
+                  <div class="col-md">
+                    <div class="card collection-card" data-disc-code="01">
+                      <div class="card-body">
+                        <div class="card-icon"></div>
+                        <div class="card-title">
+                          <div class="card-type">学科门类</div>
+                          <div>
+                            <h3 class="card-label">哲学</h3>
+                            <small class="card-code">01</small></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md">
+                    <div class="card collection-card" data-disc-code="02">
+                      <div class="card-body">
+                        <div class="card-icon"></div>
+                        <div class="card-title">
+                          <div class="card-type">学科门类</div>
+                          <div>
+                            <h3 class="card-label">经济学</h3>
+                            <small class="card-code">02</small></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md"><!-- 空的也要有 col-md --></div>
+                  <div class="col-auto m-auto"> <a class="btn btn-secondary btn-scale rounded-pill px-3" href="compare.html">检视比较<i class="bi bi-arrow-right ms-1"></i></a> </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 isotope-item major">
+              <div class="card collectionCMP-card">
+                <div class="collectionCMP-card-title">本科专业比較</div>
+                <div class="row align-items-center justify-content-center">
+                  <div class="col-md">
+                    <div class="card collection-card" data-disc-code="03">
+                      <div class="card-body">
+                        <div class="card-icon"></div>
+                        <div class="card-title">
+                          <div class="card-type">本科专业</div>
+                          <div>
+                            <h3 class="card-label">政治学、经济学与哲学</h3>
+                            <small class="card-code">030205T</small></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md">
+                    <div class="card collection-card" data-disc-code="03">
+                      <div class="card-body">
+                        <div class="card-icon"></div>
+                        <div class="card-title">
+                          <div class="card-type">本科专业</div>
+                          <div>
+                            <h3 class="card-label">信用风险管理与法律防控</h3>
+                            <small class="card-code">030104T</small></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md">
+                    <div class="card collection-card" data-disc-code="03">
+                      <div class="card-body">
+                        <div class="card-icon"></div>
+                        <div class="card-title">
+                          <div class="card-type">本科专业</div>
+                          <div>
+                            <h3 class="card-label">法学</h3>
+                            <small class="card-code">030101K</small></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-auto m-auto"> <a class="btn btn-secondary btn-scale rounded-pill px-3" href="compare.html">检视比较<i class="bi bi-arrow-right ms-1"></i></a> </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="isotope-list-none" role="status" aria-live="polite" style="display: none;"></div>
+        </div>
+        <!-- 比較 結束 --> 
       </div>
-      <!-- 筛选搜尋 end -->
     </div>
-    <!-- page-content End -->
+    <!-- page-content End --> 
   </main>
-  <footer>
-  </footer>
-  <!-- Back to Top -->
+  <footer> </footer>
+  <!-- Back to Top --> 
   <a href="#" class="btn btn-secondary rounded-circle back-to-top" aria-label="返回顶端" style="display: none;"><i class="bi bi-arrow-up"></i></a>
 </form>
-<!-- ------- ------- ------- ------- ------- ------- ------- -->
-<!-- ------- ------- ------- ------- ------- ------- ------- -->
-<!-- ------- ------- ------- ------- ------- ------- ------- -->
-<!-- JavaScript Libraries -->
-<script src="Content/js/jquery-3.4.1.min.js"></script>
-<script src="Content/lib/bootstrap-5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-<script src="Content/lib/WOW-master/dist/wow.min.js"></script>
+<!-- ------- ------- ------- ------- ------- ------- ------- --> 
+<!-- ------- ------- ------- ------- ------- ------- ------- --> 
+<!-- ------- ------- ------- ------- ------- ------- ------- --> 
+<!-- JavaScript Libraries --> 
+<script src="Content/js/jquery-3.4.1.min.js"></script> 
+<script src="Content/lib/bootstrap-5.3.8/dist/js/bootstrap.bundle.min.js"></script> 
+<script src="Content/lib/WOW-master/dist/wow.min.js"></script> 
 
-<!-- This page Javascript Libraries -->
+<!-- This page Javascript Libraries --> 
+<script src="Content/lib/isotope/isotope.pkgd.min.js"></script>
 
-<!-- This web Javascript -->
-<script src="Content/js/fn.js"></script>
-<script src="Content/js/main.js"></script>
+<!-- This web Javascript --> 
+<script src="Content/js/fn.js"></script> 
+<script src="Content/js/main.js"></script> 
 <script>
 $(document).ready(function () {
 	
 	//nav當前頁active
 	navActive('collection');
 	
+	const $grid = $('.isotope-list');
+	const $search = $('#collectionSearch');
+	const $clear = $('.collection-search .btn-clear');
+	const $empty = $('.isotope-list-none');
+	let category = '*';
+
+	function applyFilter() {
+		const query = $.trim($search.val()).toLowerCase();
+		$clear.toggle(query !== '');
+		$grid.isotope({
+			filter: function () {
+				return (category === '*' || $(this).is(category)) &&
+					(!query || $(this).find('.card-label, .card-code, .card-type')
+						.text().toLowerCase().includes(query));
+			}
+		});
+		const count = $grid.data('isotope').filteredItems.length;
+		const message = query ? '没有符合的搜寻结果' :
+			category === '.disc' ? '尚无比较的学科门类' :
+			category === '.major' ? '尚无比较的本科专业' : '尚无比较记录';
+		$empty.empty().toggle(!count);
+		if (!count) {
+			$empty.append(document.createTextNode(message));
+			if (!query) {
+				$empty.append('<br>', $('<a>', { href: 'explore.html', class: 'btn btn-secondary btn-sm rounded-pill px-3 my-2', text: '立即前往探索' })
+					.append($('<i>', { class: 'bi bi-arrow-right ms-1' })));
+			}
+		}
+		$('.isotope-nav a').removeClass('active')
+			.filter('[data-filter="' + category + '"]').addClass('active');
+		$('.breadcrumb li:last-child').text($('.isotope-nav a.active').text());
+	}
+
+	$grid.isotope({ itemSelector: '.isotope-item', layoutMode: 'fitRows' });
+	$('.isotope-nav').on('click', 'a', function (event) {
+		event.preventDefault();
+		category = $(this).attr('data-filter');
+		applyFilter();
+	});
+	$search.on('input', applyFilter);
+	$clear.on('click', function () {
+		$search.val('');
+		applyFilter();
+		$search.trigger('focus');
+	});
+	$search.closest('form').on('submit', function (event) { event.preventDefault(); });
+	function applyHash() {
+		const hash = location.hash.substring(1);
+		category = hash === 'disc' || hash === 'major' ? '.' + hash : '*';
+		applyFilter();
+	}
+	$(window).on('hashchange', applyHash);
+	applyHash();
 });
 </script>
 </body>
