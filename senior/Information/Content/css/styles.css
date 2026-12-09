@@ -1795,30 +1795,33 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore-tip .modal-body::-webkit-scrollbar-track { background-color: transparent; }
 .explore-tip .modal-body::-webkit-scrollbar-thumb { border: none; border-right: 3px solid #66b9e6; }
 
-.collection .page-header { padding-bottom: calc(3rem + calc(1rem + 2rem + 0.5rem*2 + 2px)); }
-.collection .page-header::before { background-image: url("../img/collection/banner-file.png"), url("../img/collection/banner-IP.png"), url("../img/collection/banner-bg.png"); background-repeat: no-repeat; background-size: 20% auto, 30% auto,  100% auto; background-position: left 0.5rem bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) + 1rem*.5), right 0.5rem bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) - 1rem*.5), center top; }
-@media screen and (min-width: 576px) { .collection .page-header::before { background-position: left 1rem top calc(calc(100% - calc(1rem + 2rem + 0.5rem*2 + 2px))*.5), right 1rem bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) - 1rem*.5), center top; } }
-@media screen and (min-width: 768px) { .collection .page-header::before { background-size: auto calc(calc(100% - calc(1rem + 2rem + 0.5rem*2 + 2px))*.9), auto calc(calc(100% - calc(1rem + 2rem + 0.5rem*2 + 2px))*1), 100% auto; background-position: left 5% top calc(calc(100% - calc(1rem + 2rem + 0.5rem*2 + 2px))*.5), right 5% bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) - 1rem*.5), center top; } }
-@media screen and (min-width: 992px) { .collection .page-header::before { background-position: left 5% top calc(calc(100% - calc(1rem + 2rem + 0.5rem*2 + 2px))*.5), right 5% bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) - 1rem), center top; } }
-@media screen and (min-width: 1680px) and (min-width: 576px) { .collection .page-header::before { background-position: left calc(100% - 540px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) + 1rem*.5), right calc(100% - 540px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) - 1rem), center top; } }
-@media screen and (min-width: 1680px) and (min-width: 768px) { .collection .page-header::before { background-position: left calc(100% - 720px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) + 1rem*.5), right calc(100% - 720px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) - 1rem), center top; } }
-@media screen and (min-width: 1680px) and (min-width: 992px) { .collection .page-header::before { background-position: left calc(100% - 960px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) + 1rem*.5), right calc(100% - 960px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) - 1rem), center top; } }
-@media screen and (min-width: 1680px) and (min-width: 1200px) { .collection .page-header::before { background-position: left calc(100% - 1140px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) + 1rem*.5), right calc(100% - 1140px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) - 1rem), center top; } }
-@media screen and (min-width: 1680px) and (min-width: 1400px) { .collection .page-header::before { background-position: left calc(100% - 1320px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) + 1rem*.5), right calc(100% - 1320px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) - 1rem), center top; } }
-@media screen and (min-width: 1680px) and (min-width: 1880px) { .collection .page-header::before { background-position: left calc(100% - 1440px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) + 1rem*.5), right calc(100% - 1440px) bottom calc(calc(1rem + 2rem + 0.5rem*2 + 2px) - 1rem), center top; } }
+.collection .page-header { padding-bottom: calc(3rem + calc(1rem + 2rem + 0.5rem*2)); }
+.collection .page-header::before { background-image: url("../img/collection/banner-file.png"), url("../img/collection/banner-IP.png"), url("../img/collection/banner-bg.png"); background-repeat: no-repeat; background-size: 20% auto, 30% auto,  100% auto; background-position: left 0.5rem bottom calc(calc(1rem + 2rem + 0.5rem*2) + 1rem*.5), right 0.5rem bottom calc(calc(1rem + 2rem + 0.5rem*2) - 1rem*.5), center top; }
+@media screen and (min-width: 576px) { .collection .page-header::before { background-position: left 1rem top calc(calc(100% - calc(1rem + 2rem + 0.5rem*2))*.5), right 1rem bottom calc(calc(1rem + 2rem + 0.5rem*2) - 1rem*.5), center top; } }
+@media screen and (min-width: 768px) { .collection .page-header::before { background-size: auto calc(calc(100% - calc(1rem + 2rem + 0.5rem*2))*.9), auto calc(calc(100% - calc(1rem + 2rem + 0.5rem*2))*1), 100% auto; background-position: left 5% top calc(calc(100% - calc(1rem + 2rem + 0.5rem*2))*.5), right 5% bottom calc(calc(1rem + 2rem + 0.5rem*2) - 1rem*.5), center top; } }
+@media screen and (min-width: 992px) { .collection .page-header::before { background-position: left 5% top calc(calc(100% - calc(1rem + 2rem + 0.5rem*2))*.5), right 5% bottom calc(calc(1rem + 2rem + 0.5rem*2) - 1rem), center top; } }
+@media screen and (min-width: 1680px) and (min-width: 576px) { .collection .page-header::before { background-position: left calc(100% - 540px) bottom calc(calc(1rem + 2rem + 0.5rem*2) + 1rem*.5), right calc(100% - 540px) bottom calc(calc(1rem + 2rem + 0.5rem*2) - 1rem), center top; } }
+@media screen and (min-width: 1680px) and (min-width: 768px) { .collection .page-header::before { background-position: left calc(100% - 720px) bottom calc(calc(1rem + 2rem + 0.5rem*2) + 1rem*.5), right calc(100% - 720px) bottom calc(calc(1rem + 2rem + 0.5rem*2) - 1rem), center top; } }
+@media screen and (min-width: 1680px) and (min-width: 992px) { .collection .page-header::before { background-position: left calc(100% - 960px) bottom calc(calc(1rem + 2rem + 0.5rem*2) + 1rem*.5), right calc(100% - 960px) bottom calc(calc(1rem + 2rem + 0.5rem*2) - 1rem), center top; } }
+@media screen and (min-width: 1680px) and (min-width: 1200px) { .collection .page-header::before { background-position: left calc(100% - 1140px) bottom calc(calc(1rem + 2rem + 0.5rem*2) + 1rem*.5), right calc(100% - 1140px) bottom calc(calc(1rem + 2rem + 0.5rem*2) - 1rem), center top; } }
+@media screen and (min-width: 1680px) and (min-width: 1400px) { .collection .page-header::before { background-position: left calc(100% - 1320px) bottom calc(calc(1rem + 2rem + 0.5rem*2) + 1rem*.5), right calc(100% - 1320px) bottom calc(calc(1rem + 2rem + 0.5rem*2) - 1rem), center top; } }
+@media screen and (min-width: 1680px) and (min-width: 1880px) { .collection .page-header::before { background-position: left calc(100% - 1440px) bottom calc(calc(1rem + 2rem + 0.5rem*2) + 1rem*.5), right calc(100% - 1440px) bottom calc(calc(1rem + 2rem + 0.5rem*2) - 1rem), center top; } }
 
 .collection .page-content { padding-top: 0; }
 .collection .isotope-list-none { font-size: 1.25rem; text-align: center; }
 
-.collection-nav { display: flex; margin-top: calc((.5rem*2 + 2rem + 0.5rem*2 + 2px)*-1); position: relative; }
+.collection-nav { display: flex; margin-top: calc((.5rem*2 + 2rem + 0.5rem*2)*-1); position: relative; }
 .collection-nav::before, .collection-nav::after { content: ""; display: block; flex: 1; background-image: url("data:image/svg+xml,%3Csvg id='nav-curve' xmlns='http://www.w3.org/2000/svg' version='1.1' viewBox='0 0 248 82.5'%3E %3C!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84) --%3E %3Cdefs%3E %3Cstyle%3E .st0 %7B fill: %23e6f3fb; %7D %3C/style%3E %3C/defs%3E %3Cpath class='st0' d='M0,82.5h248V0h-13s-51,.9-101.5,41.7C82.9,82.5,0,82.5,0,82.5Z'/%3E %3C/svg%3E"); background-size: cover; background-repeat: no-repeat; background-position: right center; }
 .collection-nav::after { transform: rotateY(180deg); }
 .collection-nav > [class*="container"] { background-color: #e6f3fb; box-shadow: 2px 0 #e6f3fb, -2px 0 #e6f3fb; padding-top: .5rem; padding-bottom: .5rem; }
 .collection-nav .nav { font-size: 1.25rem; }
-.collection-nav .nav-link { color: rgba(52, 58, 64, 0.75); }
+.collection-nav .nav-link { position: relative; color: rgba(52, 58, 64, 0.75); }
+.collection-nav .nav-link::after { content: ''; position: absolute; bottom: 0; left: 35%; width: 30%; height: 2px; background-color: #4f4da1; transform: scaleX(0); transform-origin: left center; transition: transform .35s ease; }
+.collection-nav .nav-link:hover::after, .collection-nav .nav-link:focus-visible::after, .collection-nav .nav-link.active::after { transform: scaleX(1); }
 .collection-nav .nav-link i { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; background-color: rgba(52, 58, 64, 0.05); border-radius: 0.375rem; font-size: 1rem; line-height: 1; margin-right: .25rem; }
-.collection-nav .nav-link:hover { color: #343a40; }
-.collection-nav .nav-link.active { border-bottom: 2px solid #4f4da1; color: #4f4da1; }
+.collection-nav .nav-link:hover, .collection-nav .nav-link:focus-visible { color: #4f4da1; }
+.collection-nav .nav-link.active { color: #4f4da1; }
+.collection-nav .nav-link.active::after { left: 0; width: 100%; }
 .collection-nav .nav-link.active i { background-color: #4f4da1; box-shadow: 0 0.5rem 1rem rgba(79, 77, 161, 0.15); color: #fff; }
 
 .collection-search { background-color: #fff; border-radius: 1rem; box-shadow: 0 0.5rem 1rem rgba(0, 104, 183, 0.15); margin-top: 2rem; margin-bottom: 2rem; padding: 0.75rem; }

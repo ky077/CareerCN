@@ -1,5 +1,5 @@
 .collection{
-	$collection-nav-height: calc(1rem + 2rem + #{$nav-link-padding-y}*2 + 2px);
+	$collection-nav-height: calc(1rem + 2rem + #{$nav-link-padding-y}*2);
 	.page-header{ 
 		$collection-header-pb: calc(#{map-get($spacers, 7)} + #{$collection-nav-height});
 		$collection-header-height: calc(100% - #{$collection-nav-height});
@@ -56,7 +56,7 @@
 }
 .collection-nav{
 	display: flex;
-  margin-top: calc((.5rem*2 + 2rem + #{$nav-link-padding-y}*2 + 2px)*-1);
+  margin-top: calc((.5rem*2 + 2rem + #{$nav-link-padding-y}*2)*-1);
 	position: relative;
 	&::before, &::after { 
 		content: "";
@@ -80,7 +80,23 @@
 		font-size: $font-size-lg;
 	}
 	.nav-link{
+		position: relative;
 		color: $body-secondary-color;
+		&::after {
+			content: '';
+			position: absolute;
+			bottom: 0;
+			left: 35%;
+			width: 30%;
+			height: 2px;
+			background-color: $secondary;
+			transform: scaleX(0);
+			transform-origin: left center;
+			transition: transform .35s ease;
+		}
+		&:hover::after, &:focus-visible::after, &.active::after {
+			transform: scaleX(1);
+		}
 		i{
 			display: inline-flex;
 			align-items: center;
@@ -94,12 +110,15 @@
 			margin-right: .25rem;
 		}
 	}
-	.nav-link:hover{
-		color: $body-color;
+	.nav-link:hover, .nav-link:focus-visible{
+		color: $secondary;
 	}
 	.nav-link.active {
-		border-bottom: 2px solid $secondary;
 		color: $secondary;
+		&::after {
+			left: 0;
+			width: 100%;
+		}
 		i{
 			background-color: $secondary;
 			box-shadow: 0 .5rem 1rem rgba($secondary, .15);
