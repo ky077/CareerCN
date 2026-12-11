@@ -288,6 +288,18 @@ $(document).ready(function () {
 	//demo 已做测评 
 	$('.data-empty').hide();
 	$('.data-tested').show();
+
+	$('.compare-items .btn-compare').on('click', function () {
+		// main.js 先切換 active；取消比較時移除同一項目的所有欄位。
+		if ($(this).hasClass('active')) return;
+
+		const $itemColumn = $(this).closest('.compare-items .row > .col');
+		const columnIndex = $itemColumn.index() - 1; // 第 1 欄是項目標題的 .col-1。
+		$('.compare-result .row').each(function () {
+			$(this).children('.col').not('.data-empty').eq(columnIndex).remove();
+		});
+		$itemColumn.remove();
+	});
 	
 	//demo 未做测评
 	/*$('.data-empty').show();
