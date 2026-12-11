@@ -239,6 +239,12 @@ $(document).ready(function () {
 	}
 
 	$grid.isotope({ itemSelector: '.isotope-item', layoutMode: 'fitRows' });
+	$grid.on('click', '.btn-favorite', function () {
+		// main.js 已先切換 active；取消最愛時移除整張卡片。
+		if ($(this).hasClass('active')) return;
+		$grid.isotope('remove', $(this).closest('.isotope-item'));
+		applyFilter();
+	});
 	$('.isotope-nav').on('click', 'a', function (event) {
 		event.preventDefault();
 		category = $(this).attr('data-filter');
