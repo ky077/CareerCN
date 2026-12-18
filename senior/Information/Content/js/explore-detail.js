@@ -137,12 +137,18 @@
         gatedDivider.querySelector('a')?.setAttribute('href', 'login.html?next=' + encodeURIComponent(target));
       }
     }
-    const pageHeader = main.querySelector('.page-header');
+    const pageHeaderTitle = main.querySelector('.page-header-title');
     const sliderTitle = main.querySelector('.explore-slider-title');
-    if (pageHeader && sliderTitle) {
-      sliderTitle.style.display = 'none';
+    if (pageHeaderTitle && sliderTitle) {
+      const $sliderTitle = $(sliderTitle);
+      let sliderShown = false;
+      $sliderTitle.hide();
       const updateSliderTitle = () => {
-        sliderTitle.style.display = pageHeader.getBoundingClientRect().bottom <= 0 ? '' : 'none';
+        const rect = pageHeaderTitle.getBoundingClientRect();
+        const shouldShow = rect.bottom <= 0 || rect.top >= window.innerHeight;
+        if (shouldShow === sliderShown) return;
+        sliderShown = shouldShow;
+        $sliderTitle.stop(true, true)[shouldShow ? 'slideDown' : 'slideUp'](220);
       };
       updateSliderTitle();
       window.addEventListener('scroll', updateSliderTitle, { passive: true });
