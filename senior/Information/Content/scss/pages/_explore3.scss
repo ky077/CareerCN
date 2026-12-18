@@ -540,4 +540,6 @@
 	}
 	
 	
-}
+}.explore3 .login-divider ~ .card { display: none; }
+.is-logged-in .explore3 .login-divider { display: none; }
+.is-logged-in .explore3 .login-divider ~ .card { display: flex; }

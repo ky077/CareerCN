@@ -3,20 +3,41 @@
   const isCategory = location.pathname.endsWith('explore1.html');
   const main = document.querySelector('main');
   if (!main) return;
-  const template = isCategory ? 'category-details.json' : 'major-details.json';
-  const details = isCategory && (!code || code === '03') ? template
-    : !isCategory && (!code || code === '030101K') ? template
+  const defaultCategory = isCategory && (!code || code === '03');
+  const defaultMajor = !isCategory && (!code || code === '030101K');
+  const dataFile = defaultCategory ? 'category-details.json'
+    : defaultMajor ? 'major-030101K.json'
     : !isCategory && code === '050201' ? 'major-050201.json' : null;
   const read = async file => {
     const response = await fetch('Content/json/' + file);
     if (!response.ok) throw Error('load');
     return response.json();
   };
+  function fillCards(cards) {
+    for (const [id, data] of Object.entries(cards || {})) {
+      const card = main.querySelector('#' + id);
+      if (!card) continue;
+      const heading = card.querySelector('.card-title');
+      const headingText = heading?.querySelector('.card-title-text');
+      if (headingText) headingText.textContent = data.title;
+      else if (heading && id !== 'admission') heading.textContent = data.title;
+      const body = card.querySelector('.card-text');
+      if (!body) continue;
+      const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT);
+      const slots = [];
+      while (walker.nextNode()) if (walker.currentNode.nodeValue.trim()) slots.push(walker.currentNode);
+      if (slots.length !== data.content.length) { console.error('卡片内容数量不符：' + id); continue; }
+      slots.forEach((slot, index) => { slot.nodeValue = data.content[index].text; });
+    }
+  }
   try {
-    const [data, catalog] = await Promise.all([read(details || template), details ? Promise.resolve(null) : read('categories.json')]);
-    const content = new DOMParser().parseFromString('<main>' + data.html + '</main>', 'text/html').querySelector('main');
+    const [data, catalog] = await Promise.all([
+      dataFile ? read(dataFile) : Promise.resolve(null),
+      code && !defaultCategory && !defaultMajor ? read('categories.json') : Promise.resolve(null)
+    ]);
+    if (data) fillCards(data.cards);
     let category, group, item;
-    if (!details) {
+    if (catalog) {
       if (isCategory) category = (catalog.data || []).find(entry => entry.code === code);
       else for (const entry of catalog.data || []) for (const major of entry.majors || []) {
         const match = (major.items || []).find(value => value.code === code);
@@ -24,30 +45,28 @@
       }
       if (!category || (!isCategory && !item)) throw Error('missing');
       const name = isCategory ? category.name : item.name;
-      content.querySelectorAll('.page-header .card-label, .explore-slider-title .card-label').forEach(node => node.textContent = name);
-      content.querySelectorAll('.page-header .card-code, .explore-slider-title .card-code').forEach(node => node.textContent = code);
-      const crumbs = content.querySelectorAll('.breadcrumb-item');
+      main.querySelectorAll('.page-header .card-label, .explore-slider-title .card-label').forEach(node => node.textContent = name);
+      main.querySelectorAll('.page-header .card-code, .explore-slider-title .card-code').forEach(node => node.textContent = code);
+      const crumbs = main.querySelectorAll('.breadcrumb-item');
       if (isCategory) crumbs[crumbs.length - 1].textContent = name + '门类';
       else {
-        crumbs[2].innerHTML = '<a href="explore1.html?code=' + encodeURIComponent(category.code) + '"></a>';
-        crumbs[2].querySelector('a').textContent = category.name + '门类';
+        crumbs[2].replaceChildren();
+        const link = document.createElement('a');
+        link.href = 'explore1.html?code=' + encodeURIComponent(category.code);
+        link.textContent = category.name + '门类';
+        crumbs[2].appendChild(link);
         crumbs[3].textContent = group.name;
         crumbs[crumbs.length - 1].textContent = name + '专业';
       }
-      content.querySelectorAll('.col-xl-9 .card-text').forEach(node => {
-        node.replaceChildren();
-        const empty = document.createElement('p');
-        empty.textContent = '无资料';
-        node.appendChild(empty);
+      if (!data) main.querySelectorAll('.col-xl-9 .card-text').forEach(body => {
+        const empty = document.createElement('p'); empty.textContent = '无资料'; body.replaceChildren(empty);
       });
-      if (isCategory) content.querySelectorAll('.login-divider').forEach(node => node.remove());
     }
-    main.innerHTML = content.innerHTML;
     if (!isCategory) {
       const detailColumn = main.querySelector('.col-xl-9 .row.gy-5');
       const divider = detailColumn?.querySelector('.login-divider');
       if (sessionStorage.getItem('niceCareerUser')) {
-        main.querySelectorAll('.login-divider').forEach(node => { node.style.setProperty('display', 'none', 'important'); });
+        main.querySelectorAll('.login-divider').forEach(node => node.style.setProperty('display', 'none', 'important'));
       } else if (detailColumn) {
         const firstCard = detailColumn.querySelector('#intro') || detailColumn.querySelector('.card');
         const gatedDivider = divider || document.createElement('div');
@@ -56,12 +75,8 @@
           gatedDivider.innerHTML = '<a class="link-secondary link-scale link-underline link-underline-opacity-0" href="login.html">立即注册登入以看更多<i class="bi bi-hand-index-thumb ms-1"></i></a>';
           firstCard?.after(gatedDivider);
         }
-        detailColumn.querySelectorAll(':scope > .card').forEach(card => {
-          if (card !== firstCard) card.style.display = 'none';
-        });
-        detailColumn.querySelectorAll(':scope > .login-divider').forEach(node => {
-          if (node !== gatedDivider) node.style.display = 'none';
-        });
+        detailColumn.querySelectorAll(':scope > .card').forEach(card => { if (card !== firstCard) card.style.display = 'none'; });
+        detailColumn.querySelectorAll(':scope > .login-divider').forEach(node => { if (node !== gatedDivider) node.style.display = 'none'; });
         const target = location.pathname.split('/').pop() + location.search;
         gatedDivider.querySelector('a')?.setAttribute('href', 'login.html?next=' + encodeURIComponent(target));
       }
@@ -71,16 +86,15 @@
     if (pageHeader && sliderTitle) {
       sliderTitle.style.display = 'none';
       const updateSliderTitle = () => {
-        if (pageHeader.getBoundingClientRect().bottom <= 0) sliderTitle.style.removeProperty('display');
-        else sliderTitle.style.display = 'none';
+        sliderTitle.style.display = pageHeader.getBoundingClientRect().bottom <= 0 ? '' : 'none';
       };
       updateSliderTitle();
       window.addEventListener('scroll', updateSliderTitle, { passive: true });
       window.addEventListener('resize', updateSliderTitle);
     }
     main.dataset.discCode = isCategory ? (code || '03') : (code || '030101K').slice(0, 2);
-    document.title = (details ? data.name : isCategory ? category.name : item.name) + (isCategory ? '｜门类介绍' : '｜专业介绍');
-  } catch {
-    main.innerHTML = '<div class="container-xl py-5" role="alert">资料加载失败。<button class="btn btn-link" type="button" onclick="location.reload()">重试</button></div>';
+    document.title = (data?.name || (isCategory ? category.name : item.name)) + (isCategory ? '｜门类介绍' : '｜专业介绍');
+  } catch (error) {
+    console.error('介绍资料加载失败', error);
   }
 })();

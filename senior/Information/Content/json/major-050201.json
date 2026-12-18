@@ -1,6 +1,374 @@
 {
+  "name": "英语",
   "code": "050201",
   "type": "major",
-  "html": " \r\n    <!-- page-header Start -->\r\n    <div class=\"container-fluid page-header\">\r\n      <div class=\"container-xl\">\r\n        <nav aria-label=\"breadcrumb\">\r\n          <ol class=\"breadcrumb\">\r\n            <li class=\"breadcrumb-item\"> <a href=\"index.html\">首页</a> </li>\r\n            <li class=\"breadcrumb-item\"> <a href=\"explore.html\">探索学科专业</a> </li>\r\n            <li class=\"breadcrumb-item\"> <a href=\"explore1.html\">文学门类</a> </li>\r\n            <li class=\"breadcrumb-item\">外国语言文学类</li>\r\n            <li class=\"breadcrumb-item active\" aria-current=\"page\">英语专业</li>\r\n          </ol>\r\n        </nav>\r\n        <h2 class=\"page-header-title\">\r\n          <div class=\"card-icon\"></div>\r\n          <div class=\"card-title\">\r\n            <div>\r\n              <h3 class=\"card-label\">英语</h3>\r\n              <small class=\"card-code\">050201</small></div>\r\n          </div>\r\n        </h2>\r\n      </div>\r\n    </div>\r\n    <!-- page-header End --> \r\n    \r\n    <!-- Content Start -->\r\n    <div class=\"page-content\">\r\n      <div class=\"container-xl\">\r\n        <div class=\"row justify-content-center gx-5\">\r\n          <div class=\"col-xl-3\">\r\n            <div class=\"explore-slider sticky-xl-top\">\r\n              <div class=\"explore-slider-title\" style=\"display: none;\">\r\n                <div class=\"card-icon\"></div>\r\n                <div class=\"card-title\">\r\n                  <div class=\"card-type\">本科专业</div>\r\n                  <div>\r\n                    <h3 class=\"card-label\">英语</h3>\r\n                    <small class=\"card-code\">050201</small></div>\r\n                </div>\r\n              </div>\r\n              <div class=\"explore-slider-tool\">\r\n                <button type=\"button\" class=\"btn btn-sm px-2 btn-favorite\"><span>加入最愛</span></button>\r\n                <button type=\"button\" class=\"btn btn-sm px-2 btn-compare\"><span>加入比較</span></button>\r\n              </div>\r\n              <ul class=\"explore-slider-list list-group d-none d-xl-block\">\r\n                <li class=\"list-group-item intro\"> <a class=\"list-group-item-action\" href=\"#intro\">专业简介</a> </li>\r\n                <li class=\"list-group-item tour\"> <a class=\"list-group-item-action\" href=\"#tour\">学习旅程</a> </li>\r\n                <li class=\"list-group-item career\"> <a class=\"list-group-item-action\" href=\"#career\">生涯发展</a> </li>\r\n                <li class=\"list-group-item myth\"> <a class=\"list-group-item-action\" href=\"#myth\">常见迷思</a> </li>\r\n                <li class=\"list-group-item compare\"> <a class=\"list-group-item-action\" href=\"#compare\">专业比较</a> </li>\r\n                <li class=\"list-group-item school\"> <a class=\"list-group-item-action\" href=\"#school\">推荐院校</a> </li>\r\n                <li class=\"list-group-item admission\"> <a class=\"list-group-item-action\" href=\"#admission\">招生政策</a> </li>\r\n              </ul>\r\n            </div>\r\n          </div>\r\n          <div class=\"col-xl-9\">\r\n            <div class=\"row gy-5 pb-5\">\r\n              <div class=\"card\" id=\"intro\">\r\n                <div class=\"card-body\">\r\n                  <h3 class=\"card-title\">专业简介</h3>\r\n                  <div class=\"card-text\">\r\n                    <h4 class=\"card-subtitle visually-hidden\">背景与历史</h4>\r\n                    <p>中国大陆高校的英语专业通常归属于「外国语言文学类」（本科专业常见名称为英语/英语语言文学）。传统培养重点在语言能力（听说读写译）与文学文化素养；近年随着跨境电商、国际传播与企业出海需求扩大，部分高校在英语专业内加强翻译、商务沟通、国别与区域研究、数字内容与跨文化传播等方向，但不同学校的侧重差异很大。</p>\r\n                    <div class=\"row g-4 pt-3\">\r\n                      <div class=\"col\">\r\n                        <div class=\"card-panel\">\r\n                          <h4 class=\"card-panel-title\"><i class=\"bi bi-crosshair me-1\"></i>专业目标</h4>\r\n                          <p>英语系的目标不是只把英语「考高分」，而是培养能在不同场景中用英语完成「理解—表达—协作」：能读懂较长、较正式的文本，能把中文信息清楚地用英文说明，并能在跨文化沟通中降低误解，同时具备基本人文素养与批判性阅读能力。</p>\r\n                        </div>\r\n                      </div>\r\n                      <div class=\"col\">\r\n                        <div class=\"card-panel\">\r\n                          <h4 class=\"card-panel-title\"><i class=\"bi bi-person-check me-1\"></i>适合对象</h4>\r\n                          <ul>\r\n                            <li>愿意长期累积语言输入与输出，能接受「天天练、慢慢变强」的学习方式</li>\r\n                            <li>对文化差异、国际议题或文本分析有兴趣，不只把英语当成考试科目</li>\r\n                            <li>愿意把英语与另一个方向结合（如翻译/教育/商务/传播/法律基础等），打造第二专长</li>\r\n                          </ul>\r\n                        </div>\r\n                      </div>\r\n                    </div>\r\n                  </div>\r\n                </div>\r\n              </div>\r\n              <div class=\"login-divider\"> <a href=\"login.html\" class=\"link-secondary link-scale link-underline link-underline-opacity-0\">立即注册登入以看更多<i class=\"bi bi-hand-index-thumb ms-1\"></i></a> </div>\r\n              <div class=\"card\" id=\"tour\">\r\n                <div class=\"card-body\">\r\n                  <h3 class=\"card-title\">学习旅程</h3>\r\n                  <div class=\"card-text\">\r\n                    <h4 class=\"card-subtitle\">高中阶段准备</h4>\r\n                    <div class=\"card-subtext\">\r\n                      <h5 class=\"badge\">学科基础</h5>\r\n                      <p>英语：大学英语专业的训练强度通常高于高中，包含大量阅读、写作与口语输出；高中若能建立稳定阅读与输出习惯（写作/口语），进入大学会更顺。</p>\r\n                      <p>语文：英语专业很吃「母语理解与表达」。翻译、写作与论证都需要把观点讲清楚、结构写完整；语文能力越好，越能把英文表达做得更精准。</p>\r\n                      <h5 class=\"badge\">能力培养</h5>\r\n                      <p>长文本阅读能力、口语表达与临场反应、信息整理与写作结构能力。</p>\r\n                    </div>\r\n                    <h4 class=\"card-subtitle\">学系内容与特色</h4>\r\n                    <div class=\"card-subtext\">\r\n                      <h5 class=\"badge\">核心课程</h5>\r\n                      <p>基础会计学／会计学原理、财务会计、管理会计、成本会计、财务管理、审计学、税法与税务实务、财务报表分析</p>\r\n                      <h5 class=\"badge\">研究领域</h5>\r\n                      <p>翻译研究（口笔译与翻译技术）、应用语言学与二语习得（含英语教学）、英语文学与文化研究、话语研究与跨文化传播、国别与区域研究（部分高校以英语为工具支撑）</p>\r\n                      <h5 class=\"badge\">教学方式</h5>\r\n                      <p>情境教学、实务与实习</p>\r\n                    </div>\r\n                  </div>\r\n                </div>\r\n              </div>\r\n              <div class=\"card\" id=\"career\">\r\n                <div class=\"card-body\">\r\n                  <h3 class=\"card-title\"><span class=\"card-title-icon\"></span><span class=\"card-title-text\">生涯发展</span></h3>\r\n                  <div class=\"card-text\">\r\n                    <h4 class=\"card-subtitle\">就业方向</h4>\r\n                    <div class=\"card-subtext\">\r\n                      <ul>\r\n                        <li>法律实务领域： 在律师事务所或企业法务部门从事合规与法律支持工作。</li>\r\n                        <li>公共治理与司法体系： 进入法院、检察院或政府法制部门，须通过相应考试。</li>\r\n                        <li>企业与金融合规领域： 在大型企业、互联网或金融机构从事合规与风控相关工作。</li>\r\n                      </ul>\r\n                    </div>\r\n                    <h4 class=\"card-subtitle\">升学路径</h4>\r\n                    <div class=\"card-subtext\">\r\n                      <p>可报考法学学术型硕士、法律硕士（法学/非法学），或跨考公共管理、国际关系等相关专业。</p>\r\n                    </div>\r\n                    <h4 class=\"card-subtitle\">行业前景</h4>\r\n                    <div class=\"card-subtext\">\r\n                      <p>随着合规要求提升与社会法治化进程推进，法律专业需求持续存在，但不同城市、院校背景与个人能力差异显著影响就业质量。</p>\r\n                    </div>\r\n                  </div>\r\n                </div>\r\n              </div>\r\n              <div class=\"card\" id=\"myth\">\r\n                <div class=\"card-body\">\r\n                  <h4 class=\"card-title\"><span class=\"card-title-icon\"></span><span class=\"card-title-text\">常见迷思</span></h4>\r\n                  <div class=\"card-text\">\r\n                    <h4 class=\"card-subtitle\"><span class=\"badge\">误区</span>英语系就是把英文学好，毕业自然好找工作？</h4>\r\n                    <div class=\"card-subtext\">\r\n                      <p><span class=\"badge\">事实</span>英语是工具型能力，真正拉开差距的是你把英语用在什么场景，以及是否有第二专长。</p>\r\n                    </div>\r\n                    <h4 class=\"card-subtitle\"><span class=\"badge\">误区</span>英语系毕业只能当老师或翻译？</h4>\r\n                    <div class=\"card-subtext\">\r\n                      <p><span class=\"badge\">事实</span>老师与翻译是常见路径，但不是唯一；跨境运营、出海企业、品牌国际化、内容与国际传播等也常需要英语人才。</p>\r\n                    </div>\r\n                    <h4 class=\"card-subtitle\"><span class=\"badge\">误区</span>口语好就够了，阅读写作不重要？</h4>\r\n                    <div class=\"card-subtext\">\r\n                      <p><span class=\"badge\">事实</span>大学英语专业更吃重高强度阅读与写作（含翻译与论证），很多含金量较高的岗位也看重书面表达与正式文本理解。</p>\r\n                    </div>\r\n                  </div>\r\n                </div>\r\n              </div>\r\n              <div class=\"card\" id=\"compare\">\r\n                <div class=\"card-body\">\r\n                  <h4 class=\"card-title\"><span class=\"card-title-icon\"></span><span class=\"card-title-text\">相关专业</span></h4>\r\n                  <div class=\"card-text\">\r\n                    <table>\r\n                      <tbody>\r\n                        <tr>\r\n                          <th><h4 class=\"card-subtitle\">翻译</h4></th>\r\n                          <td><p>更偏口笔译实务与翻译技术/流程 更偏口笔译实务与翻译技术更偏口笔译实务与翻译技术更偏口笔译实务与翻译口笔译实务与翻译技术更偏口笔译实务与翻译口笔译实务与翻译技术更偏口笔译实务与翻译口笔译实务与翻译技术更偏口笔译实务与翻译</p></td>\r\n                        </tr>\r\n                        <tr>\r\n                          <th><h4 class=\"card-subtitle\">商务英语</h4></th>\r\n                          <td><p>英语放进商务场景，偏外贸/跨境沟通</p></td>\r\n                        </tr>\r\n                      </tbody>\r\n                    </table>\r\n                  </div>\r\n                </div>\r\n              </div>\r\n              <div class=\"card\" id=\"school\">\r\n                <div class=\"card-body\">\r\n                  <h3 class=\"card-title\">推荐院校</h3>\r\n                  <div class=\"card-text\">\r\n                    <h4 class=\"card-subtitle\">外语类院校体系<small>语言资源与国际化环境最集中</small></h4>\r\n                    <div class=\"card-subtext\">\r\n                      <div class=\"card-panel\">\r\n                        <h5 class=\"card-panel-title\">北京外国语大学</h5>\r\n                        <p>外语类标杆之一，语言训练强度高，对外事、外交与国际交流资源更集中；适合愿意高强度打磨语言能力、并希望接触更国际化平台的学生。</p>\r\n                      </div>\r\n                      <div class=\"card-panel\">\r\n                        <h5 class=\"card-panel-title\">上海外国语大学</h5>\r\n                        <p>外语与国际事务结合度高，翻译与跨文化方向成熟；位于上海，对外企、跨境业务与语言服务实习相对便利。</p>\r\n                      </div>\r\n                      <div class=\"card-panel\">\r\n                        <h5 class=\"card-panel-title\">广东外语外贸大学</h5>\r\n                        <p>与外贸、跨境电商与外向型产业连结紧密，商务英语与实务导向特色明显；适合更偏商务与出海运营路线的学生。</p>\r\n                      </div>\r\n                    </div>\r\n                    <h4 class=\"card-subtitle\">综合研究型高校<small>学术底盘与跨学科平台强</small></h4>\r\n                    <div class=\"card-subtext\">\r\n                      <div class=\"card-panel\">\r\n                        <h5 class=\"card-panel-title\">北京大学</h5>\r\n                        <p>人文学科底盘深，语言学、文学与跨文化研究资源强；适合学术取向或希望英语＋人文社科交叉发展的学生。</p>\r\n                      </div>\r\n                      <div class=\"card-panel\">\r\n                        <h5 class=\"card-panel-title\">复旦大学</h5>\r\n                        <p>位于上海，重视语言能力与社会现实结合；对媒体、内容、国际传播或跨国企业方向的同学更友好。</p>\r\n                      </div>\r\n                      <div class=\"card-panel\">\r\n                        <h5 class=\"card-panel-title\">南京大学</h5>\r\n                        <p>文学与语言学研究传统稳健、学风扎实；适合能长期投入阅读与研究训练的学生。</p>\r\n                      </div>\r\n                      <div class=\"card-panel\">\r\n                        <h5 class=\"card-panel-title\">浙江大学</h5>\r\n                        <p>综合平台强，利于英语与管理、科技、数据等方向做交叉；适合把英语作为「底座」再迭加理工/商科能力的学生。</p>\r\n                      </div>\r\n                    </div>\r\n                    <h4 class=\"card-subtitle\">师范体系强校<small>英语教学与课程研究资源较完整</small></h4>\r\n                    <div class=\"card-subtext\">\r\n                      <div class=\"card-panel\">\r\n                        <h5 class=\"card-panel-title\">北京师范大学</h5>\r\n                        <p>师范与教育学科优势明显；若目标更偏英语教育、教研与教材/课程研发，匹配度更高。</p>\r\n                      </div>\r\n                      <div class=\"card-panel\">\r\n                        <h5 class=\"card-panel-title\">华东师范大学</h5>\r\n                        <p>教育学科与城市资源结合度高；对英语教学、教育科技或课程研发方向更友好。</p>\r\n                      </div>\r\n                    </div>\r\n                  </div>\r\n                </div>\r\n              </div>\r\n              <div class=\"card\" id=\"admission\">\r\n                <div class=\"card-body\">\r\n                  <h3 class=\"card-title\">招生政策 <span class=\"card-title-remark\">\r\n                    <label class=\"card-title-remark-date\">2025</label>\r\n                    年最新信息</span></h3>\r\n                  <div class=\"card-text\">\r\n                    <h4 class=\"card-subtitle\">外语语种限制与英语单科要求</h4>\r\n                    <div class=\"card-subtext\">\r\n                      <p>不少高校在招生章程中会明确：英语类专业只招收「高考外语语种为英语」的考生；部分院校还会对报考英语、翻译、商务英语等专业提出英语单科成绩门坎。</p>\r\n                      <div class=\"card-panel\">\r\n                        <ul>\r\n                          <li>对选择日语/俄语等作为高考外语科目的考生特别重要：即使总分很高，也可能无法填报部分英语类专业。</li>\r\n                          <li>是否设单科门坎、门坎多少，以目标院校当年招生章程为准。</li>\r\n                        </ul>\r\n                      </div>\r\n                    </div>\r\n                    <h4 class=\"card-subtitle\">「外国语言文学类」大类招生与分流更常见</h4>\r\n                    <div class=\"card-subtext\">\r\n                      <p>不少高校在招生章程中会明确：英语类专业只招收「高考外语语种为英语」的考生；部分院校还会对报考英语、翻译、商务英语等专业提出英语单科成绩门坎。</p>\r\n                      <div class=\"card-panel\">\r\n                        <ul>\r\n                          <li>入学后仍可能面临二次选择，部分高校以「外国语言文学类」或「外语类」大类招生，入学后再按成绩、志愿与规则分流到英语、翻译或其他语种专业。</li>\r\n                          <li>对尚未完全确定方向的学生更有弹性，但也意味着入学后仍需维持较好学业表现。</li>\r\n                          <li>分流规则差异很大，填报前建议查看院系分流细则或往年公告。</li>\r\n                        </ul>\r\n                      </div>\r\n                    </div>\r\n                    <h4 class=\"card-subtitle\">特殊类型招生仍存在，但门坎非常明确</h4>\r\n                    <div class=\"card-subtext\">\r\n                      <p>不少高校在招生章程中会明确：英语类专业只招收「高考外语语种为英语」的考生；部分院校还会对报考英语、翻译、商务英语等专业提出英语单科成绩门坎。</p>\r\n                      <div class=\"card-panel\">\r\n                        <ul>\r\n                          <li>外语类专业仍有「外国语中学保送生」等特殊渠道，但通常仅面向具备推荐资格的外国语中学，并按相关规定执行。</li>\r\n                          <li>对多数普通高中考生而言，主要仍是普通高考（含新高考）通道；若不是外国语中学体系，通常不需要把保送生作为主路径。</li>\r\n                        </ul>\r\n                      </div>\r\n                    </div>\r\n                  </div>\r\n                </div>\r\n              </div>\r\n            </div>\r\n          </div>\r\n        </div>\r\n      </div>\r\n    </div>\r\n    <!-- Content End --> \r\n  ",
-  "name": "英语"
+  "cards": {
+    "intro": {
+      "title": "专业简介",
+      "content": [
+        {
+          "type": "heading",
+          "text": "背景与历史"
+        },
+        {
+          "type": "paragraph",
+          "text": "中国大陆高校的英语专业通常归属于「外国语言文学类」（本科专业常见名称为英语/英语语言文学）。传统培养重点在语言能力（听说读写译）与文学文化素养；近年随着跨境电商、国际传播与企业出海需求扩大，部分高校在英语专业内加强翻译、商务沟通、国别与区域研究、数字内容与跨文化传播等方向，但不同学校的侧重差异很大。"
+        },
+        {
+          "type": "heading",
+          "text": "专业目标"
+        },
+        {
+          "type": "paragraph",
+          "text": "英语系的目标不是只把英语「考高分」，而是培养能在不同场景中用英语完成「理解—表达—协作」：能读懂较长、较正式的文本，能把中文信息清楚地用英文说明，并能在跨文化沟通中降低误解，同时具备基本人文素养与批判性阅读能力。"
+        },
+        {
+          "type": "heading",
+          "text": "适合对象"
+        },
+        {
+          "type": "listItem",
+          "text": "愿意长期累积语言输入与输出，能接受「天天练、慢慢变强」的学习方式"
+        },
+        {
+          "type": "listItem",
+          "text": "对文化差异、国际议题或文本分析有兴趣，不只把英语当成考试科目"
+        },
+        {
+          "type": "listItem",
+          "text": "愿意把英语与另一个方向结合（如翻译/教育/商务/传播/法律基础等），打造第二专长"
+        }
+      ]
+    },
+    "tour": {
+      "title": "学习旅程",
+      "content": [
+        {
+          "type": "heading",
+          "text": "高中阶段准备"
+        },
+        {
+          "type": "heading",
+          "text": "学科基础"
+        },
+        {
+          "type": "paragraph",
+          "text": "英语：大学英语专业的训练强度通常高于高中，包含大量阅读、写作与口语输出；高中若能建立稳定阅读与输出习惯（写作/口语），进入大学会更顺。"
+        },
+        {
+          "type": "paragraph",
+          "text": "语文：英语专业很吃「母语理解与表达」。翻译、写作与论证都需要把观点讲清楚、结构写完整；语文能力越好，越能把英文表达做得更精准。"
+        },
+        {
+          "type": "heading",
+          "text": "能力培养"
+        },
+        {
+          "type": "paragraph",
+          "text": "长文本阅读能力、口语表达与临场反应、信息整理与写作结构能力。"
+        },
+        {
+          "type": "heading",
+          "text": "学系内容与特色"
+        },
+        {
+          "type": "heading",
+          "text": "核心课程"
+        },
+        {
+          "type": "paragraph",
+          "text": "基础会计学／会计学原理、财务会计、管理会计、成本会计、财务管理、审计学、税法与税务实务、财务报表分析"
+        },
+        {
+          "type": "heading",
+          "text": "研究领域"
+        },
+        {
+          "type": "paragraph",
+          "text": "翻译研究（口笔译与翻译技术）、应用语言学与二语习得（含英语教学）、英语文学与文化研究、话语研究与跨文化传播、国别与区域研究（部分高校以英语为工具支撑）"
+        },
+        {
+          "type": "heading",
+          "text": "教学方式"
+        },
+        {
+          "type": "paragraph",
+          "text": "情境教学、实务与实习"
+        }
+      ]
+    },
+    "career": {
+      "title": "生涯发展",
+      "content": [
+        {
+          "type": "heading",
+          "text": "就业方向"
+        },
+        {
+          "type": "listItem",
+          "text": "法律实务领域： 在律师事务所或企业法务部门从事合规与法律支持工作。"
+        },
+        {
+          "type": "listItem",
+          "text": "公共治理与司法体系： 进入法院、检察院或政府法制部门，须通过相应考试。"
+        },
+        {
+          "type": "listItem",
+          "text": "企业与金融合规领域： 在大型企业、互联网或金融机构从事合规与风控相关工作。"
+        },
+        {
+          "type": "heading",
+          "text": "升学路径"
+        },
+        {
+          "type": "paragraph",
+          "text": "可报考法学学术型硕士、法律硕士（法学/非法学），或跨考公共管理、国际关系等相关专业。"
+        },
+        {
+          "type": "heading",
+          "text": "行业前景"
+        },
+        {
+          "type": "paragraph",
+          "text": "随着合规要求提升与社会法治化进程推进，法律专业需求持续存在，但不同城市、院校背景与个人能力差异显著影响就业质量。"
+        }
+      ]
+    },
+    "myth": {
+      "title": "常见迷思",
+      "content": [
+        {
+          "type": "label",
+          "text": "误区"
+        },
+        {
+          "type": "heading",
+          "text": "英语系就是把英文学好，毕业自然好找工作？"
+        },
+        {
+          "type": "label",
+          "text": "事实"
+        },
+        {
+          "type": "paragraph",
+          "text": "英语是工具型能力，真正拉开差距的是你把英语用在什么场景，以及是否有第二专长。"
+        },
+        {
+          "type": "label",
+          "text": "误区"
+        },
+        {
+          "type": "heading",
+          "text": "英语系毕业只能当老师或翻译？"
+        },
+        {
+          "type": "label",
+          "text": "事实"
+        },
+        {
+          "type": "paragraph",
+          "text": "老师与翻译是常见路径，但不是唯一；跨境运营、出海企业、品牌国际化、内容与国际传播等也常需要英语人才。"
+        },
+        {
+          "type": "label",
+          "text": "误区"
+        },
+        {
+          "type": "heading",
+          "text": "口语好就够了，阅读写作不重要？"
+        },
+        {
+          "type": "label",
+          "text": "事实"
+        },
+        {
+          "type": "paragraph",
+          "text": "大学英语专业更吃重高强度阅读与写作（含翻译与论证），很多含金量较高的岗位也看重书面表达与正式文本理解。"
+        }
+      ]
+    },
+    "compare": {
+      "title": "相关专业",
+      "content": [
+        {
+          "type": "heading",
+          "text": "翻译"
+        },
+        {
+          "type": "paragraph",
+          "text": "更偏口笔译实务与翻译技术/流程 更偏口笔译实务与翻译技术更偏口笔译实务与翻译技术更偏口笔译实务与翻译口笔译实务与翻译技术更偏口笔译实务与翻译口笔译实务与翻译技术更偏口笔译实务与翻译口笔译实务与翻译技术更偏口笔译实务与翻译"
+        },
+        {
+          "type": "heading",
+          "text": "商务英语"
+        },
+        {
+          "type": "paragraph",
+          "text": "英语放进商务场景，偏外贸/跨境沟通"
+        },
+        {
+          "type": "heading",
+          "text": ""
+        },
+        {
+          "type": "paragraph",
+          "text": ""
+        }
+      ]
+    },
+    "school": {
+      "title": "推荐院校",
+      "content": [
+        {
+          "type": "heading",
+          "text": "外语类院校体系"
+        },
+        {
+          "type": "smallText",
+          "text": "语言资源与国际化环境最集中"
+        },
+        {
+          "type": "heading",
+          "text": "北京外国语大学"
+        },
+        {
+          "type": "paragraph",
+          "text": "外语类标杆之一，语言训练强度高，对外事、外交与国际交流资源更集中；适合愿意高强度打磨语言能力、并希望接触更国际化平台的学生。"
+        },
+        {
+          "type": "heading",
+          "text": "上海外国语大学"
+        },
+        {
+          "type": "paragraph",
+          "text": "外语与国际事务结合度高，翻译与跨文化方向成熟；位于上海，对外企、跨境业务与语言服务实习相对便利。"
+        },
+        {
+          "type": "heading",
+          "text": "广东外语外贸大学"
+        },
+        {
+          "type": "smallText",
+          "text": "与外贸、跨境电商与外向型产业连结紧密，商务英语与实务导向特色明显；适合更偏商务与出海运营路线的学生。"
+        },
+        {
+          "type": "heading",
+          "text": "综合研究型高校"
+        },
+        {
+          "type": "paragraph",
+          "text": "学术底盘与跨学科平台强"
+        },
+        {
+          "type": "heading",
+          "text": "北京大学"
+        },
+        {
+          "type": "paragraph",
+          "text": "人文学科底盘深，语言学、文学与跨文化研究资源强；适合学术取向或希望英语＋人文社科交叉发展的学生。"
+        },
+        {
+          "type": "heading",
+          "text": "复旦大学"
+        },
+        {
+          "type": "paragraph",
+          "text": "位于上海，重视语言能力与社会现实结合；对媒体、内容、国际传播或跨国企业方向的同学更友好。"
+        },
+        {
+          "type": "heading",
+          "text": "南京大学"
+        },
+        {
+          "type": "paragraph",
+          "text": "文学与语言学研究传统稳健、学风扎实；适合能长期投入阅读与研究训练的学生。"
+        },
+        {
+          "type": "heading",
+          "text": "浙江大学"
+        },
+        {
+          "type": "smallText",
+          "text": "综合平台强，利于英语与管理、科技、数据等方向做交叉；适合把英语作为「底座」再迭加理工/商科能力的学生。"
+        },
+        {
+          "type": "heading",
+          "text": "师范体系强校"
+        },
+        {
+          "type": "paragraph",
+          "text": "英语教学与课程研究资源较完整"
+        },
+        {
+          "type": "heading",
+          "text": "北京师范大学"
+        },
+        {
+          "type": "paragraph",
+          "text": "师范与教育学科优势明显；若目标更偏英语教育、教研与教材/课程研发，匹配度更高。"
+        },
+        {
+          "type": "heading",
+          "text": "华东师范大学"
+        },
+        {
+          "type": "paragraph",
+          "text": "教育学科与城市资源结合度高；对英语教学、教育科技或课程研发方向更友好。"
+        }
+      ]
+    },
+    "admission": {
+      "title": "招生政策 2025 年最新信息",
+      "content": [
+        {
+          "type": "heading",
+          "text": "外语语种限制与英语单科要求"
+        },
+        {
+          "type": "paragraph",
+          "text": "不少高校在招生章程中会明确：英语类专业只招收「高考外语语种为英语」的考生；部分院校还会对报考英语、翻译、商务英语等专业提出英语单科成绩门坎。"
+        },
+        {
+          "type": "listItem",
+          "text": "对选择日语/俄语等作为高考外语科目的考生特别重要：即使总分很高，也可能无法填报部分英语类专业。"
+        },
+        {
+          "type": "listItem",
+          "text": "是否设单科门坎、门坎多少，以目标院校当年招生章程为准。"
+        },
+        {
+          "type": "heading",
+          "text": "「外国语言文学类」大类招生与分流更常见"
+        },
+        {
+          "type": "paragraph",
+          "text": "不少高校在招生章程中会明确：英语类专业只招收「高考外语语种为英语」的考生；部分院校还会对报考英语、翻译、商务英语等专业提出英语单科成绩门坎。"
+        },
+        {
+          "type": "listItem",
+          "text": "入学后仍可能面临二次选择，部分高校以「外国语言文学类」或「外语类」大类招生，入学后再按成绩、志愿与规则分流到英语、翻译或其他语种专业。"
+        },
+        {
+          "type": "listItem",
+          "text": "对尚未完全确定方向的学生更有弹性，但也意味着入学后仍需维持较好学业表现。"
+        },
+        {
+          "type": "heading",
+          "text": "分流规则差异很大，填报前建议查看院系分流细则或往年公告。"
+        },
+        {
+          "type": "paragraph",
+          "text": "特殊类型招生仍存在，但门坎非常明确"
+        },
+        {
+          "type": "listItem",
+          "text": "不少高校在招生章程中会明确：英语类专业只招收「高考外语语种为英语」的考生；部分院校还会对报考英语、翻译、商务英语等专业提出英语单科成绩门坎。"
+        },
+        {
+          "type": "listItem",
+          "text": "外语类专业仍有「外国语中学保送生」等特殊渠道，但通常仅面向具备推荐资格的外国语中学，并按相关规定执行。 对多数普通高中考生而言，主要仍是普通高考（含新高考）通道；若不是外国语中学体系，通常不需要把保送生作为主路径。"
+        }
+      ]
+    }
+  }
 }

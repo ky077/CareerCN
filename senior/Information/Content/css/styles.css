@@ -3122,6 +3122,12 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="13"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
 .explore3[data-disc-code="13"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 
+.explore3 .login-divider ~ .card { display: none; }
+
+.is-logged-in .explore3 .login-divider { display: none; }
+
+.is-logged-in .explore3 .login-divider ~ .card { display: flex; }
+
 .explore-tip .modal-content { background: linear-gradient(135deg, #FFF580 30%, #008BD6 100%); text-align: center; }
 .explore-tip .modal-body { text-shadow: 1px 1px rgba(255, 255, 255, 0.25); }
 .explore-tip .modal-body::-webkit-scrollbar { background-color: transparent; }
