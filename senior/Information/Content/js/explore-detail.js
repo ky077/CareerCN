@@ -40,24 +40,28 @@
         empty.textContent = '无资料';
         node.appendChild(empty);
       });
-      content.querySelectorAll('.login-divider').forEach(node => node.remove());
+      if (isCategory) content.querySelectorAll('.login-divider').forEach(node => node.remove());
     }
     main.innerHTML = content.innerHTML;
     if (!isCategory) {
       const detailColumn = main.querySelector('.col-xl-9 .row.gy-5');
       const divider = detailColumn?.querySelector('.login-divider');
       if (sessionStorage.getItem('niceCareerUser')) {
-        detailColumn?.querySelectorAll('.login-divider').forEach(node => node.remove());
+        main.querySelectorAll('.login-divider').forEach(node => { node.style.setProperty('display', 'none', 'important'); });
       } else if (detailColumn) {
-        const firstCard = detailColumn.querySelector('.card');
+        const firstCard = detailColumn.querySelector('#intro') || detailColumn.querySelector('.card');
         const gatedDivider = divider || document.createElement('div');
         if (!divider) {
           gatedDivider.className = 'login-divider';
           gatedDivider.innerHTML = '<a class="link-secondary link-scale link-underline link-underline-opacity-0" href="login.html">立即注册登入以看更多<i class="bi bi-hand-index-thumb ms-1"></i></a>';
           firstCard?.after(gatedDivider);
         }
-        let next = gatedDivider.nextElementSibling;
-        while (next) { const remove = next; next = next.nextElementSibling; remove.remove(); }
+        detailColumn.querySelectorAll(':scope > .card').forEach(card => {
+          if (card !== firstCard) card.style.display = 'none';
+        });
+        detailColumn.querySelectorAll(':scope > .login-divider').forEach(node => {
+          if (node !== gatedDivider) node.style.display = 'none';
+        });
         const target = location.pathname.split('/').pop() + location.search;
         gatedDivider.querySelector('a')?.setAttribute('href', 'login.html?next=' + encodeURIComponent(target));
       }
