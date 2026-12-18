@@ -5,24 +5,25 @@ function logState(){
 	var pathName = document.location.pathname;
 	let fileName = pathName.substring(pathName.lastIndexOf('/') + 1); 		
 	
-	var logState = false; 
-    if ( searchParams.has('uid') ){
-		logState = true;		
-	} 
+	var logState = !!sessionStorage.getItem('niceCareerUser');
 	
 	//登入
 	if( logState === true){ 
 		//所有連結都加searchParams
 		
 		//header
-		$('.nav-login').hide(); 
+		$('.nav-login, .nav-register').hide(); 
 		$('.nav-logout, .nav-user').show(); 
 	} 
 	//未登入
 	else{ 
 		//header
-		$('.nav-login').show(); 
+		$('.nav-login, .nav-register').show();
 		$('.nav-logout, .nav-user').hide(); 
+		$('.nav-collection, .nav-myRecommend').each(function () {
+			const target = $(this).attr('href');
+			$(this).attr('href', 'login.html?next=' + encodeURIComponent(target));
+		});
 	}
 }
 

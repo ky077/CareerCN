@@ -45,15 +45,12 @@
 <form>
   <!-- Spinner Start -->
   <div id="spinner" class="show">
-    <div class="spinner-border" role="status">
-      <span class="visually-hidden">加载中...</span>
-    </div>
+    <div class="spinner-border" role="status"> <span class="visually-hidden">加载中...</span> </div>
   </div>
   <!-- Spinner End -->
   
-  <header>
-  </header>
-  <main class="explore">
+  <header> </header>
+  <main class="explore"> 
     <!-- page-header Start -->
     <div class="container-fluid page-header">
       <div class="container-xl">
@@ -62,78 +59,68 @@
         <div class="row align-items-center justify-content-start justify-content-lg-center explore-search  wow animate__animated animate__slideInUp">
           <div class="col-9 col-lg-6 position-relative">
             <div class="input-group rounded-pill">
-              <input type="text" class="form-control form-search" placeholder="输入关键词搜寻学科或专业..." id="exploreSearch" autocomplete="off">
+              <input type="text" class="form-control form-search" placeholder="你对什么感兴趣？输入关键词，我陪你找找看！" id="exploreSearch" autocomplete="off">
               <button class="btn btn-outline-primary bg-transparent btn-clear" type="button" title="清除" style="display: none;"><span class="me-1 visually-hidden">清除</span></button>
             </div>
-            <img src="Content/img/nice-hi.apng" alt="" class="explore-search-IP"/>
-          </div>
+            <div class="explore-quick-search"><span>或试试：</span> <a role="button" class="explore-quick-link" data-quick-filter="popular">热门专业</a>、 <a role="button" class="explore-quick-link" data-quick-filter="recommend">我的推荐</a></div>
+            <img src="Content/img/nice-hi.apng" alt="赞宝" class="explore-search-IP"/> </div>
         </div>
-        <!-- 搜尋 结束 -->
+        <!-- 搜尋 结束 --> 
         <!-- 探索介绍 开始 -->
         <div class="explore-intro wow animate__animated animate__slideInUp">
           <div class="row explore-intro-frame">
-            <div class="col-6 col-md explore-intro-item">
-              <i class="bi bi-layers explore-intro-icon" aria-hidden="true"></i>
+            <div class="col-6 col-md explore-intro-item"> <i class="bi bi-layers explore-intro-icon" aria-hidden="true"></i>
               <div><strong class="explore-intro-count">12</strong><span class="explore-intro-label">学科门类</span></div>
             </div>
-            <div class="col-6 col-md explore-intro-item">
-              <i class="bi bi-grid-fill explore-intro-icon" aria-hidden="true"></i>
+            <div class="col-6 col-md explore-intro-item"> <i class="bi bi-grid-fill explore-intro-icon" aria-hidden="true"></i>
               <div><strong class="explore-intro-count">92</strong><span class="explore-intro-label">专业类别</span></div>
             </div>
-            <div class="col-6 col-md explore-intro-item">
-              <i class="bi bi-mortarboard explore-intro-icon" aria-hidden="true"></i>
+            <div class="col-6 col-md explore-intro-item"> <i class="bi bi-mortarboard explore-intro-icon" aria-hidden="true"></i>
               <div><strong class="explore-intro-count">845</strong><span class="explore-intro-label">本科专业</span></div>
             </div>
-            <div class="col-6 col-md explore-intro-item">
-              <i class="bi bi-compass explore-intro-icon" aria-hidden="true"></i>
-              <div><strong class="explore-intro-count">07</strong><span class="explore-intro-label"><a href="#" role="button" data-bs-toggle="modal" data-bs-target="#guideModal">核心导览<i class="bi bi-question-circle-fill"></i></a></span>
-              </div>
+            <div class="col-6 col-md explore-intro-item"> <i class="bi bi-compass explore-intro-icon" aria-hidden="true"></i>
+              <div><strong class="explore-intro-count">07</strong><span class="explore-intro-label"><a href="#" role="button" data-bs-toggle="modal" data-bs-target="#guideModal">核心导览<i class="bi bi-question-circle-fill"></i></a></span> </div>
             </div>
           </div>
         </div>
-        <!-- 探索介绍 结束 -->
+        <!-- 探索介绍 结束 --> 
       </div>
     </div>
-    <!-- page-header End -->
+    <!-- page-header End --> 
     
     <!-- page-content Start -->
-    <div class="page-content">
+    <div class="page-content"> 
       <!-- 学科专业 开始 -->
       <div class="explore-card wow animate__animated animate__slideInUp">
         <div class="container-xl">
           <div class="row justify-content-center">
-            <div class="col-md-10" id="categoryList">
-              <div class="card" data-disc-code="01">
-                <div class="card-body">
-                  <div class="card-icon"></div>
-                  <div class="card-title">
-                    <div>
-                      <h3 class="card-label">哲学</h3>
-                      <small class="card-code">01</small></div>
-                    <a class="icon-link icon-link-hover card-go-intro" href="explore1.html">查看门类介绍<i class="bi bi-arrow-right ms-1"></i></a>
+            <div class="col-md-10">
+              <div id="exploreSearchStatus" class="explore-card-search-remark" role="status" aria-live="polite">当前查看：<strong>全部学科门类</strong> <button type="button" class="btn btn-sm btn-clear btn-light" id="exploreViewClear" title="清除" style="display: none;">清除</button></div>
+              <div id="categoryList">
+                <div class="card" data-disc-code="01">
+                  <div class="card-body">
+                    <div class="card-icon"></div>
+                    <div class="card-title">
+                      <div>
+                        <h3 class="card-label">哲学</h3>
+                        <small class="card-code">01</small></div>
+                      <a class="icon-link icon-link-hover card-go-intro" href="explore1.html">查看门类介绍<i class="bi bi-arrow-right ms-1"></i></a> </div>
+                    <div class="card-info">包含<span class="card-info-count">1</span>个专业类 <a class="btn btn-sm card-info-toggle collapsed" href="#collapse-01" data-bs-toggle="collapse" role="button" aria-expanded="false">收合专业</a> </div>
                   </div>
-                  <div class="card-info">包含<span class="card-info-count">1</span>个专业类
-                    <a class="btn btn-sm card-info-toggle collapsed" href="#collapse-01" data-bs-toggle="collapse" role="button" aria-expanded="false">收合专业</a>
-                  </div>
-                </div>
-                <div class="card-footer">
-                  <div class="card-list collapse" id="collapse-01">
-                    <h4 class="card-list-title"><span class="card-label">哲学类</span>
-                      <samll class="card-code">0101</samll>
-                    </h4>
-                    <div class="list-group card-list-group">
-                      <a href="explore3.html" class="list-group-item list-group-item-action"><span class="card-label">哲学</span>
-                      <samll class="card-code">010101</samll>
-                      </a>
-                      <a href="explore3.html" class="list-group-item list-group-item-action"><span class="card-label">逻辑学</span>
-                      <samll class="card-code">010102</samll>
-                      </a>
-                      <a href="explore3.html" class="list-group-item list-group-item-action"><span class="card-label">宗教学</span>
-                      <samll class="card-code">010103K</samll>
-                      </a>
-                      <a href="explore3.html" class="list-group-item list-group-item-action"><span class="card-label">伦理学</span>
-                      <samll class="card-code">010104T</samll>
-                      </a>
+                  <div class="card-footer">
+                    <div class="card-list collapse" id="collapse-01">
+                      <h4 class="card-list-title"><span class="card-label">哲学类</span>
+                        <samll class="card-code">0101</samll>
+                      </h4>
+                      <div class="list-group card-list-group"> <a href="explore3.html" class="list-group-item list-group-item-action"><span class="card-label">哲学</span>
+                        <samll class="card-code">010101</samll>
+                        </a> <a href="explore3.html" class="list-group-item list-group-item-action"><span class="card-label">逻辑学</span>
+                        <samll class="card-code">010102</samll>
+                        </a> <a href="explore3.html" class="list-group-item list-group-item-action"><span class="card-label">宗教学</span>
+                        <samll class="card-code">010103K</samll>
+                        </a> <a href="explore3.html" class="list-group-item list-group-item-action"><span class="card-label">伦理学</span>
+                        <samll class="card-code">010104T</samll>
+                        </a> </div>
                     </div>
                   </div>
                 </div>
@@ -142,9 +129,9 @@
           </div>
         </div>
       </div>
-      <!-- 学科专业 结束 -->
+      <!-- 学科专业 结束 --> 
     </div>
-    <!-- page-content End -->
+    <!-- page-content End --> 
     
     <!-- Modal#guideModal Start -->
     <div class="modal fade" id="guideModal" tabindex="-1" aria-labelledby="guideModalLabel" aria-hidden="true">
@@ -288,40 +275,105 @@
         </div>
       </div>
     </div>
-    <!-- Modal#guideModal End -->
+    <!-- Modal#guideModal End --> 
   </main>
-  <footer>
-  </footer>
-  <!-- Back to Top -->
+  <footer> </footer>
+  <div class="toast-container helper-toast-container position-fixed p-3">
+    <div id="exploreHelperToast" class="toast helper-toast" role="status" aria-live="polite" aria-atomic="true" data-bs-autohide="false">
+      <div class="toast-header helper-toast-header"><span class="me-auto helper-toast-title">赞宝帮助</span>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="关闭赞宝提醒" id="helperClose"></button>
+      </div>
+      <div class="toast-body helper-toast-body">
+        <div class="helper-text">不知道从哪个学科开始？先点一个感兴趣的看看吧！</div>
+        <div class="helper-actions mt-2">
+          <button type="button" class="btn btn-outline-primary btn-sm rounded-pill" data-bs-dismiss="toast">我知道了</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Back to Top --> 
   <a href="#" class="btn btn-secondary rounded-circle back-to-top" style="display: none;"><i class="bi bi-arrow-up"></i></a>
 </form>
-<!-- ------- ------- ------- ------- ------- ------- ------- -->
-<!-- ------- ------- ------- ------- ------- ------- ------- -->
-<!-- ------- ------- ------- ------- ------- ------- ------- -->
-<!-- JavaScript Libraries -->
-<script src="Content/js/jquery-3.4.1.min.js"></script>
-<script src="Content/lib/bootstrap-5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-<script src="Content/lib/WOW-master/dist/wow.min.js"></script>
+<!-- ------- ------- ------- ------- ------- ------- ------- --> 
+<!-- ------- ------- ------- ------- ------- ------- ------- --> 
+<!-- ------- ------- ------- ------- ------- ------- ------- --> 
+<!-- JavaScript Libraries --> 
+<script src="Content/js/jquery-3.4.1.min.js"></script> 
+<script src="Content/lib/bootstrap-5.3.8/dist/js/bootstrap.bundle.min.js"></script> 
+<script src="Content/lib/WOW-master/dist/wow.min.js"></script> 
 
-<!-- This page Javascript Libraries -->
+<!-- This page Javascript Libraries --> 
 
-<!-- This web Javascript -->
-<script src="Content/js/fn.js"></script>
-<script src="Content/js/main.js"></script>
+<!-- This web Javascript --> 
+<script src="Content/js/fn.js"></script> 
+<script src="Content/js/main.js"></script> 
 <script>
 $(document).ready(function() {
 	//nowPage
   $('.nav-explore').addClass('active');
 
 	let allCategories = [];
+	let openCodes = new Set(['01']);
+	let searchTimer;
+	let quickMode = '';
+	const popularNames = ['汉语言文学', '高分子材料与工程', '能源与动力工程', '航空航天工程', '中西医临床医学'];
+	const recommendedCodes = new Set(['12', '01', '03', '13', '07']);
 	const $search = $('#exploreSearch');
 	const $clear = $('.explore-search .btn-clear');
+	const $status = $('#exploreSearchStatus');
+	const $viewLabel = $status.find('strong');
+	const $viewClear = $('#exploreViewClear');
+	let helperDismissed = false;
+	let helperVisible = false;
+	const $helper = $('.helper-toast-container');
+	const helperToast = bootstrap.Toast.getOrCreateInstance(document.getElementById('exploreHelperToast'), { autohide: false });
+	$('#exploreHelperToast [data-bs-dismiss="toast"]').on('click', function () { helperDismissed = true; helperVisible = false; });
+	function setHelperVisible(visible) {
+	  if (helperVisible === visible) return;
+	  helperVisible = visible;
+	  if (visible) helperToast.show(); else helperToast.hide();
+	}
+	function updateExploreHelper() {
+	  const list = document.getElementById('categoryList');
+	  const searchIP = document.querySelector('.explore-search-IP');
+	  const searchIPRect = searchIP && searchIP.getBoundingClientRect();
+	  const searchIPVisible = searchIPRect && searchIPRect.top < window.innerHeight && searchIPRect.bottom > 0 && searchIPRect.left < window.innerWidth && searchIPRect.right > 0;
+	  if (!list || searchIPVisible || helperDismissed || $.trim($search.val())) { setHelperVisible(false); return; }
+	  const footerHeight = $('footer').outerHeight() || 0;
+	  const distanceToBottom = $(document).height() - ($(window).scrollTop() + $(window).height());
+	  $helper.toggleClass('is-near-footer', distanceToBottom <= footerHeight).css('--helper-footer-bottom', footerHeight + 'px');
+	  setHelperVisible(list.getBoundingClientRect().top < window.innerHeight * 0.55);
+	}
+	$(window).on('scroll.exploreHelper resize.exploreHelper', updateExploreHelper);
+	function showQuickFilter(mode) {
+	  if (mode === 'recommend' && !sessionStorage.getItem('niceCareerUser')) {
+	    location.href = 'login.html?next=' + encodeURIComponent('explore.html?filter=recommend');
+	    return;
+	  }
+	  quickMode = mode;
+	  $search.val(mode === 'popular' ? '热门专业' : '我的推荐');
+	  filterCategories();
+	  document.getElementById('categoryList').scrollIntoView({ behavior: 'smooth' });
+	}
+	$('.explore-quick-link').on('click', function (event) { event.preventDefault(); showQuickFilter($(this).data('quick-filter')); });
 
 	function filterCategories() {
 	  const query = $.trim($search.val()).toLowerCase();
-	  $clear.toggle(query !== '');
+	  $clear.toggle(query !== '' || quickMode !== '');
+	  $viewClear.toggle(query !== '' || quickMode !== '');
+	  if (quickMode) {
+	    $viewLabel.text(quickMode === 'popular' ? '热门专业 TOP 5' : '我的推荐');
+	    const matches = quickMode === 'recommend'
+	      ? allCategories.filter(category => recommendedCodes.has(category.code))
+	      : allCategories.map(category => ({ ...category, majors: (category.majors || []).map(major => ({ ...major, items: (major.items || []).filter(item => popularNames.includes(item.name)) })).filter(major => major.items.length) })).filter(category => category.majors.length);
+	    renderCategories(matches, quickMode === 'popular', quickMode === 'recommend' ? new Set() : openCodes, quickMode === 'popular' ? popularNames : [], quickMode === 'recommend');
+	    setHelperVisible(false);
+	    return;
+	  }
+	  $viewLabel.text(query ? '搜索：' + $.trim($search.val()) : '全部学科门类');
+	  if (query) setHelperVisible(false);
 	  if (!query) {
-	    renderCategories(allCategories);
+	    renderCategories(allCategories, false, openCodes);
 	    return;
 	  }
 
@@ -337,20 +389,24 @@ $(document).ready(function() {
 	    return majors.length ? { ...category, majors: majors } : null;
 	  }).filter(Boolean);
 
-	  renderCategories(matches, true);
+	  renderCategories(matches, true, openCodes);
 	}
 
-	$search.on('input', filterCategories);
+	$search.on('input', function () { quickMode = ''; clearTimeout(searchTimer); searchTimer = setTimeout(filterCategories, 120); });
 	$clear.on('click', function () {
+	  quickMode = '';
 	  $search.val('');
 	  filterCategories();
 	  $search.trigger('focus');
 	});
+	$viewClear.on('click', function () { $clear.trigger('click'); });
 	$search.closest('form').on('submit', function (event) {
 	  event.preventDefault();
 	});
 
 	$('#categoryList').on('show.bs.collapse hide.bs.collapse', '.card-list', function (event) {
+	  const code = $(this).closest('.card').attr('data-disc-code');
+	  if (event.type === 'show') openCodes.add(code); else openCodes.delete(code);
 	  $(this).closest('.card').find('.card-info-toggle').text(
 	    event.type === 'show' ? '收合专业' : '展开专业'
 	  );
@@ -359,16 +415,21 @@ $(document).ready(function() {
 	//探索學科專業清單
 	$.getJSON("Content/json/categories.json", function (res) {
     allCategories = res.data || [];
+	const counts = [allCategories.length, allCategories.reduce((n,c) => n + (c.majors || []).length, 0), allCategories.reduce((n,c) => n + (c.majors || []).reduce((m,g) => m + (g.items || []).length, 0), 0)];
+	$('.explore-intro-count').each(function(i){ if(i < 3) $(this).text(counts[i]); });
     filterCategories();
-  });
+    if (new URLSearchParams(location.search).get('filter') === 'recommend' && sessionStorage.getItem('niceCareerUser')) {
+      showQuickFilter('recommend');
+    }
+  }).fail(function(){ $('#categoryList').html('<div class="text-center py-5" role="alert">资料加载失败。<button type="button" class="btn btn-link" id="retryCategories">重试</button></div>'); $('#retryCategories').on('click', () => location.reload()); });
 });	
 	
-function renderCategories(data, expandMatches = false) {
+function renderCategories(data, expandMatches = false, openCodes = new Set(), popularNames = [], showRecommendBadges = false) {
   const $wrap = $("#categoryList");
   $wrap.empty();
 
   if (!data.length) {
-    $wrap.append('<div id="exploreSearchEmpty" class="text-center py-5">找不到符合的学科或专业，请换个关键词试试。</div>');
+    $wrap.append('<div id="exploreSearchEmpty" class="text-center py-5" role="status">找不到符合的学科或专业，请换个关键词试试。</div>');
     return;
   }
 
@@ -385,8 +446,8 @@ function renderCategories(data, expandMatches = false) {
       // items
       $.each(majorClass.items || [], function (_, item) {
         itemsHtml += `
-          <a href="explore3.html" class="list-group-item list-group-item-action">
-            <span class="card-label">${item.name}</span>
+          <a href="explore3.html?code=${encodeURIComponent(item.code)}" class="list-group-item list-group-item-action">
+            ${popularNames.includes(item.name) ? `<span class="popular-rank-badge" data-rank="${popularNames.indexOf(item.name) + 1}">TOP ${popularNames.indexOf(item.name) + 1}</span>` : ''}<span class="card-label">${item.name}</span>
             <small class="card-code">${item.code}</small>
           </a>
         `;
@@ -411,8 +472,10 @@ function renderCategories(data, expandMatches = false) {
             <div>
               <h3 class="card-label">${category.name}</h3>
               <small class="card-code">${category.code}</small>
+              ${showRecommendBadges && ['12', '01', '03'].includes(category.code) ? '<span class="recommend-badge TA">我的优势</span>' : ''}
+              ${showRecommendBadges && ['12', '13', '07'].includes(category.code) ? '<span class="recommend-badge TI">我的兴趣</span>' : ''}
             </div>
-            <a class="icon-link icon-link-hover card-go-intro" href="explore1.html">查看门类介绍<i class="bi bi-arrow-right ms-1"></i></a>
+            <a class="icon-link icon-link-hover card-go-intro" href="explore1.html?code=${encodeURIComponent(category.code)}">查看门类介绍<i class="bi bi-arrow-right ms-1"></i></a>
           </div>
           <div class="card-info">
             包含<span class="card-info-count">${(category.majors || []).length}</span>个专业类
@@ -433,7 +496,7 @@ function renderCategories(data, expandMatches = false) {
   // 搜尋時展開所有符合的門類；清空時恢復預設的第一個展開。
   const lists = expandMatches
     ? $wrap.find('.card-list.collapse').get()
-    : $wrap.find('.card-list.collapse').first().get();
+    : $wrap.find('.card').filter(function(){ return openCodes.has($(this).attr('data-disc-code')); }).find('.card-list.collapse').get();
   lists.forEach(function (list) {
     bootstrap.Collapse.getOrCreateInstance(list, { toggle: false }).show();
   });

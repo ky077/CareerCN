@@ -173,7 +173,7 @@
 			width: 3rem;
 			height: 3rem;
 			overflow: hidden;
-			background-color: tint-color($color, 90%);
+			background-color: $color;
 			border-radius: $border-radius-lg;
 			position: relative;
 			&::after{
@@ -186,7 +186,7 @@
 				left: 0;
 				right: 0;
 				bottom: 0;
-				background-color: $color; 
+				background-color: $white;
 				mask-image: url($icon-svg);
 				mask-repeat: no-repeat;
 				mask-position: center;
@@ -198,7 +198,7 @@
 			margin-bottom: 0;
 			.card-type{
 				color: $body-secondary-color;	
-				font-size: $sub-sup-font-size;
+				font-size: .75rem;
 			}
 			.card-label{
 				display: inline;

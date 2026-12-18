@@ -109,17 +109,8 @@
 
 <!-- This web Javascript --> 
 <script src="Content/js/fn.js"></script> 
-<script src="Content/js/main.js"></script> 
-<script>
-	
-//[重設密碼]
-$('#RESET').click(function(){
-	alertModalDOM('<div class="text-center">您已成功重设密码，可立即用新密码登入！</div>', size='md', btnOkText='确定');
-	$('#ALERT_OK').click(function(){
-		window.location.href = 'login.html';	
-	});
-});
-	
-</script>
+<script src="Content/js/main.js"></script>
+<script src="Content/js/local-account.js"></script> 
+
 </body>
 </html>

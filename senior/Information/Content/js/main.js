@@ -27,7 +27,7 @@
   //Sticky Navbar
   $(window).scroll(function () {
     var scrollTop = $(this).scrollTop();
-    var footerOffset = $('footer').offset().top;
+    var footerOffset = $('footer').offset()?.top ?? Infinity;
     var windowHeight = $(window).height();
 
     if (scrollTop > 300 && scrollTop + windowHeight < footerOffset) {
@@ -49,7 +49,7 @@
       $('.back-to-top').fadeOut('slow');
     }
 
-    if (scrollTop + $(window).height() >= $('footer').offset().top - 20) {
+    if (scrollTop + $(window).height() >= ($('footer').offset()?.top ?? Infinity) - 20) {
       $('.back-to-top').css({
         position: 'absolute',
         top: $('footer').offset().top - $('.back-to-top').outerHeight() - 20
@@ -117,28 +117,29 @@
 					// 動態載入模態框內容
 					$.get('testSchedule.html', function(data) {
 							$('body').append(data);
-							$('#modal-testSchedule').modal('show');
-					});
+							bootstrap.Modal.getOrCreateInstance(document.getElementById('modal-testSchedule')).show();
+					}).fail(function(){ alertModalDOM('测评安排说明暂时无法加载。'); });
 			} else {
 					// 顯示已經加載的模態框
-					$('#modal-testSchedule').modal('show');
+				bootstrap.Modal.getOrCreateInstance(document.getElementById('modal-testSchedule')).show();
 			}
 	});
 	
 		//[加入/取消最愛]點擊
-	$('.btn-favorite').click(function(){
+	$(document).on('click', '.btn-favorite', function(){
 		$(this).toggleClass('active'); 
 		
 		if ($(this).hasClass('active')) { 
+			$(this).find('span').text('已加最愛');
 			//收合特效
-			collectAn($(this), $('.nav-collection'));
+			if ($('.nav-collection').length) collectAn($(this), $('.nav-collection'));
 			
 			setTimeout(function() {
 				//吐司推播通知
 				toastDOM('成功加入最愛。'); 
 			}, 100);
 		} else { 
-			$(this).find('span').text('加入'); 
+			$(this).find('span').text('加入最愛'); 
 			
 			setTimeout(function() {
 				//吐司推播通知
@@ -148,21 +149,21 @@
 	});
 	
 	//[加入/取消比較]點擊
-	$('.btn-compare').click(function(){
+	$(document).on('click', '.btn-compare', function(){
 		$(this).toggleClass('active'); 
 		
 		if ($(this).hasClass('active')) {  
-			$(this).find('span').text('取消'); 
+			$(this).find('span').text('正在比較'); 
 			
 			//收合特效
-			collectAn($(this), $('.compare-offcanvas'));
+			if ($('.compare-offcanvas').length) collectAn($(this), $('.compare-offcanvas'));
 			
 			setTimeout(function() {
 				//吐司推播通知
 				toastDOM('成功加入比較。');
 			}, 100);
 		} else { 
-			$(this).find('span').text('加入'); 
+			$(this).find('span').text('加入比較'); 
 			
 			setTimeout(function() {
 				//吐司推播通知

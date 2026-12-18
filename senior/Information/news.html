@@ -82,7 +82,9 @@
             <div class="col news-item isotope-item adm-update">
               <div class="card h-100"> <a class="ratio ratio-16x9" href="news-detail.html?n=1"><img src="Content/img/news/news-1.jpg" class="card-img-top" alt=""> </a>
                 <div class="card-body">
-                  <h3 class="card-title"><a href="news-detail.html?n=1">广西启动2026年普通高校招生考试报名信息采集工作</a></h3>
+                  <h3 class="card-title">
+                    <div class="text-primary fs-6 mb-1">招生动态</div>
+                    <a href="news-detail.html?n=1">广西启动2026年普通高校招生考试报名信息采集工作</a></h3>
                   <p class="card-text">近日，广西招生考试院发布《关于做好广西2026年普通高校招生考试报名信息采集工作的通知》，明确广西2026年普通高校招生考试报名工作安排。报名信息采集将于2025年10月21日至10月31日进行，符合条件的考生须在规定时间内完成网上报名并参加现场核验。</p>
                 </div>
                 <div class="card-footer"> <small class="text-body-tertiary">2025-12-16</small><a class="icon-link icon-link-hover link-secondary" href="news-detail.html?n=1">看更多<i class="bi bi-arrow-right ms-1"></i></a> </div>
@@ -93,7 +95,9 @@
             <div class="col news-item isotope-item adm-update">
               <div class="card h-100"> <a class="ratio ratio-16x9" href="news-detail.html?n=2"><img src="Content/img/news/news-2.jpg" class="card-img-top" alt=""> </a>
                 <div class="card-body">
-                  <h3 class="card-title"><a href="news-detail.html?n=2">自治区招生考试院公布广西2025年普通高校招生录取最低控制分数线</a></h3>
+                  <h3 class="card-title">
+                    <div class="text-primary fs-6 mb-1">招生动态</div>
+                    <a href="news-detail.html?n=2">自治区招生考试院公布广西2025年普通高校招生录取最低控制分数线</a></h3>
                   <p class="card-text">2025年6月25日，自治区招生考试院发布通知，经自治区党委教育工作领导小组专题会议审定，广西2025年普通高校招生各类别、各批次录取最低控制分数线正式公布。
                     在本科批次方面，普通本科录取最低控制分数线为：首选历史402分、首选物理370分。特殊类型招生录取最低控制分数线为：首选历史518分、首选物理495分，该分数线适用于强基计划、高校专项计划及军队院校等招生类型。 </p>
                 </div>
@@ -105,7 +109,9 @@
             <div class="col news-item isotope-item prog-insight">
               <div class="card h-100"> <a class="ratio ratio-16x9" href="news-detail.html?n=3"><img src="Content/img/news/news-3.jpg" class="card-img-top" alt=""> </a>
                 <div class="card-body">
-                  <h3 class="card-title"><a href="news-detail.html?n=3">台湾师大研发新型生涯发展评量工具</a></h3>
+                  <h3 class="card-title">
+                    <div class="text-primary fs-6 mb-1" id="newsTag">专业解读</div>
+                    <a href="news-detail.html?n=3">台湾师大研发新型生涯发展评量工具</a></h3>
                   <p class="card-text">研究揭示学生职涯探索困境　建构适性化生涯辅导新模式
                     因应青少年生涯发展与升学抉择需求，台湾师范大学整合心理测量与教育科技研究成果，研发新一代生涯发展评量工具，透过潛能测验、兴趣测验与职涯信息系统的系统化应用，协助学生深化自我认知，并为学校推动适性生涯辅导提供实证基础。相关研究同时揭示当前学生在职涯探索历程中所面临的结构性问题，并提出具体政策与辅导建议。 </p>
                 </div>
@@ -143,6 +149,17 @@
 $(document).ready(function() {
 	//nowPage
   $('.nav-news').addClass('active');
+	$.getJSON('Content/json/news.json').done(function(data) {
+		const newsById = new Map((data.news || []).map(item => [String(item.id), item]));
+		$('.news-item').each(function() {
+			const href = $(this).find('.card-title a').attr('href');
+			const id = new URL(href, location.href).searchParams.get('n');
+			const item = newsById.get(id);
+			if (item) $(this).find('.card-title .text-primary').text(item.tags || '');
+		});
+	}).fail(function() {
+		$('.news-item .card-title .text-primary').text('');
+	});
 	
 	
 	//點[活動專區]各項目，篩選出各項目內容 

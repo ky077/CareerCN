@@ -75,7 +75,7 @@
                     <button class="btn btn-showHidePD" type="button" id="togglePassword" aria-label="显示或隐藏密码"> <i class="bi bi-eye-slash-fill"></i> </button>
                   </div>
                 </div>
-                <div class="mb-1"><a href="myRecommend.html?uid=0" class="btn btn-primary w-100">立即登录</a></div>
+                <div class="mb-1"><a href="myRecommend.html" id="demoLogin" class="btn btn-primary w-100">立即登录</a></div>
                 <p class="small text-center mb-5 text-body-secondary">还没有账号？<a href="register.html">免费注册</a></p>
               </div>
             </div>
@@ -130,12 +130,8 @@
 
 <!-- This web Javascript --> 
 <script src="Content/js/fn.js"></script> 
-<script src="Content/js/main.js"></script> 
-<script>
-//[忘記密碼]	
-$('#btnGetPd').click(function(){
-    alertModalDOM('已将重制密码信寄送至您的邮箱<div class="text-info">a***a@gmail.com</div>', 'md', '确定');
-});
-</script>
+<script src="Content/js/main.js"></script>
+<script src="Content/js/local-account.js"></script> 
+
 </body>
 </html>
