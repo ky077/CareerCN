@@ -5,7 +5,7 @@
   if (!main) return;
   const defaultCategory = isCategory && (!code || code === '03');
   const defaultMajor = !isCategory && (!code || code === '030101K');
-  const dataFile = defaultCategory ? 'category-details.json'
+  const dataFile = defaultCategory ? 'disc-03.json'
     : defaultMajor ? 'major-030101K.json'
     : !isCategory && code === '050201' ? 'major-050201.json' : null;
   const read = async file => {
@@ -74,7 +74,7 @@
   try {
     const [data, catalog] = await Promise.all([
       dataFile ? read(dataFile) : Promise.resolve(null),
-      code && !defaultCategory && !defaultMajor ? read('categories.json') : Promise.resolve(null)
+      code && !defaultCategory && !defaultMajor ? read('disc-major-catalog.json') : Promise.resolve(null)
     ]);
     if (data) fillCards(data.cards);
     let category, group, item;
@@ -103,7 +103,7 @@
         const empty = document.createElement('p'); empty.textContent = '无资料'; body.replaceChildren(empty);
       });
     }
-    if (!isCategory) {
+    {
       const detailColumn = main.querySelector('.col-xl-9 .row.gy-5');
       const divider = detailColumn?.querySelector('.login-divider');
       if (sessionStorage.getItem('niceCareerUser')) {

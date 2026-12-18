@@ -413,7 +413,7 @@ $(document).ready(function() {
 	});
 
 	//探索學科專業清單
-	$.getJSON("Content/json/categories.json", function (res) {
+	$.getJSON("Content/json/disc-major-catalog.json", function (res) {
     allCategories = res.data || [];
 	const counts = [allCategories.length, allCategories.reduce((n,c) => n + (c.majors || []).length, 0), allCategories.reduce((n,c) => n + (c.majors || []).reduce((m,g) => m + (g.items || []).length, 0), 0)];
 	$('.explore-intro-count').each(function(i){ if(i < 3) $(this).text(counts[i]); });

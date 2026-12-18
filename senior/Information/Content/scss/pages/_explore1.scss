@@ -541,4 +541,6 @@
 	}
 	
 	
-}
+}.explore1 .login-divider ~ .card { display: none; }
+.is-logged-in .explore1 .login-divider { display: none; }
+.is-logged-in .explore1 .login-divider ~ .card { display: flex; }
