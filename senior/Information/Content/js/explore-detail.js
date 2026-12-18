@@ -76,7 +76,11 @@
       dataFile ? read(dataFile) : Promise.resolve(null),
       code && !defaultCategory && !defaultMajor ? read('disc-major-catalog.json') : Promise.resolve(null)
     ]);
-    if (data) fillCards(data.cards);
+    if (data) {
+      fillCards(data.cards);
+      main.querySelectorAll('.page-header .card-label, .explore-slider-title .card-label').forEach(node => { node.textContent = data.name; });
+      main.querySelectorAll('.page-header .card-code, .explore-slider-title .card-code').forEach(node => { node.textContent = data.code; });
+    }
     let category, group, item;
     if (catalog) {
       if (isCategory) category = (catalog.data || []).find(entry => entry.code === code);
