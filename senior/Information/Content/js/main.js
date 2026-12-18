@@ -11,6 +11,13 @@
 
   logState();
 
+  // Header is loaded asynchronously, so handle logout through delegation.
+  $(document).on('click', '.nav-logout', function (event) {
+    event.preventDefault();
+    sessionStorage.removeItem('niceCareerUser');
+    window.location.href = 'index.html';
+  });
+
   //Spinner
   var spinner = function () {
     setTimeout(function () {
