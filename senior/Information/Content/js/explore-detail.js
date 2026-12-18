@@ -156,6 +156,14 @@
       window.addEventListener('resize', updateSliderTitle);
     }
     main.dataset.discCode = isCategory ? (code || '03') : (code || '030101K').slice(0, 2);
+    const headerIP = main.querySelector('.page-header-IP');
+    const headerImage = headerIP?.querySelector('img');
+    if (headerImage) {
+      const imageCode = code || data?.code;
+      headerImage.onload = () => { headerIP.style.display = ''; };
+      headerImage.onerror = () => { headerIP.style.display = 'none'; };
+      headerImage.src = 'Content/img/explore/IP/' + encodeURIComponent(imageCode) + '.png';
+    }
     document.title = (data?.name || (isCategory ? category.name : item.name)) + (isCategory ? '｜门类介绍' : '｜专业介绍');
   } catch (error) {
     console.error('介绍资料加载失败', error);
