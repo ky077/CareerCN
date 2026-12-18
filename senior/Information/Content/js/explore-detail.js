@@ -3,6 +3,17 @@
   const isCategory = location.pathname.endsWith('explore1.html');
   const main = document.querySelector('main');
   if (!main) return;
+  main.querySelectorAll('.explore-slider-list .list-group-item-action[href^="#"]').forEach(link => {
+    link.addEventListener('click', event => {
+      const target = document.getElementById(link.hash.slice(1));
+      if (!target || target.getClientRects().length === 0) return;
+      event.preventDefault();
+      const headerHeight = document.querySelector('header .navbar')?.getBoundingClientRect().height || 0;
+      const top = window.scrollY + target.getBoundingClientRect().top - headerHeight - 12;
+      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      main.querySelectorAll('.explore-slider-list .list-group-item-action').forEach(item => item.classList.toggle('active', item === link));
+    });
+  });
   const defaultCategory = isCategory && (!code || code === '03');
   const defaultMajor = !isCategory && (!code || code === '030101K');
   const dataFile = defaultCategory ? 'disc-03.json'
