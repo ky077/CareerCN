@@ -24,7 +24,7 @@
       event.preventDefault();
       sessionStorage.setItem('niceCareerUser', value('inputEmail') || 'demo');
       const requested = new URLSearchParams(location.search).get('next');
-      const destination = requested && /^(explore\.html(?:\?filter=recommend)?|explore3\.html(?:\?code=[A-Za-z0-9]+)?|collectionFAV\.html|myRecommend\.html)$/.test(requested)
+      const destination = requested && /^[A-Za-z0-9_-]+\.html(?:\?(?:code=[A-Za-z0-9]+|filter=recommend))?$/.test(requested)
         ? requested : 'myRecommend.html';
       location.href = destination;
     });

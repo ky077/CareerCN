@@ -133,7 +133,15 @@
 	});
 	
 		//[加入/取消最愛]點擊
-	$(document).on('click', '.btn-favorite', function(){
+	function requireLoginForAction(event) {
+		if (sessionStorage.getItem('niceCareerUser')) return false;
+		event.preventDefault();
+		const currentPage = location.pathname.split('/').pop() + location.search;
+		location.href = 'login.html?next=' + encodeURIComponent(currentPage);
+		return true;
+	}
+	$(document).on('click', '.btn-favorite', function(event){
+		if (requireLoginForAction(event)) return;
 		$(this).toggleClass('active'); 
 		
 		if ($(this).hasClass('active')) { 
@@ -156,7 +164,8 @@
 	});
 	
 	//[加入/取消比較]點擊
-	$(document).on('click', '.btn-compare', function(){
+	$(document).on('click', '.btn-compare', function(event){
+		if (requireLoginForAction(event)) return;
 		$(this).toggleClass('active'); 
 		
 		if ($(this).hasClass('active')) {  
