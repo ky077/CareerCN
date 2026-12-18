@@ -2150,8 +2150,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="01"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="01"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="01"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="01"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="01"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="01"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="01"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="01"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 .explore3[data-disc-code="02"] .page-header::before { background-image: url("../img/explore/bg-top.png"); background-repeat: no-repeat; background-size: 100% auto; background-position: center top; }
 .explore3[data-disc-code="02"] .page-header::after { content: ""; display: block; width: 25%; height: 100%; position: absolute; top: 0; right: 0; bottom: 0; }
@@ -2238,8 +2238,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="02"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="02"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="02"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="02"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="02"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="02"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="02"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="02"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 .explore3[data-disc-code="03"] .page-header::before { background-image: url("../img/explore/bg-top.png"); background-repeat: no-repeat; background-size: 100% auto; background-position: center top; }
 .explore3[data-disc-code="03"] .page-header::after { content: ""; display: block; width: 25%; height: 100%; position: absolute; top: 0; right: 0; bottom: 0; }
@@ -2326,8 +2326,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="03"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="03"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="03"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="03"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="03"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="03"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="03"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="03"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 .explore3[data-disc-code="04"] .page-header::before { background-image: url("../img/explore/bg-top.png"); background-repeat: no-repeat; background-size: 100% auto; background-position: center top; }
 .explore3[data-disc-code="04"] .page-header::after { content: ""; display: block; width: 25%; height: 100%; position: absolute; top: 0; right: 0; bottom: 0; }
@@ -2414,8 +2414,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="04"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="04"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="04"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="04"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="04"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="04"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="04"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="04"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 .explore3[data-disc-code="05"] .page-header::before { background-image: url("../img/explore/bg-top.png"); background-repeat: no-repeat; background-size: 100% auto; background-position: center top; }
 .explore3[data-disc-code="05"] .page-header::after { content: ""; display: block; width: 25%; height: 100%; position: absolute; top: 0; right: 0; bottom: 0; }
@@ -2502,8 +2502,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="05"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="05"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="05"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="05"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="05"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="05"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="05"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="05"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 .explore3[data-disc-code="06"] .page-header::before { background-image: url("../img/explore/bg-top.png"); background-repeat: no-repeat; background-size: 100% auto; background-position: center top; }
 .explore3[data-disc-code="06"] .page-header::after { content: ""; display: block; width: 25%; height: 100%; position: absolute; top: 0; right: 0; bottom: 0; }
@@ -2590,8 +2590,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="06"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="06"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="06"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="06"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="06"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="06"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="06"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="06"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 .explore3[data-disc-code="07"] .page-header::before { background-image: url("../img/explore/bg-top.png"); background-repeat: no-repeat; background-size: 100% auto; background-position: center top; }
 .explore3[data-disc-code="07"] .page-header::after { content: ""; display: block; width: 25%; height: 100%; position: absolute; top: 0; right: 0; bottom: 0; }
@@ -2678,8 +2678,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="07"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="07"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="07"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="07"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="07"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="07"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="07"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="07"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 .explore3[data-disc-code="08"] .page-header::before { background-image: url("../img/explore/bg-top.png"); background-repeat: no-repeat; background-size: 100% auto; background-position: center top; }
 .explore3[data-disc-code="08"] .page-header::after { content: ""; display: block; width: 25%; height: 100%; position: absolute; top: 0; right: 0; bottom: 0; }
@@ -2766,8 +2766,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="08"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="08"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="08"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="08"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="08"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="08"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="08"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="08"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 .explore3[data-disc-code="09"] .page-header::before { background-image: url("../img/explore/bg-top.png"); background-repeat: no-repeat; background-size: 100% auto; background-position: center top; }
 .explore3[data-disc-code="09"] .page-header::after { content: ""; display: block; width: 25%; height: 100%; position: absolute; top: 0; right: 0; bottom: 0; }
@@ -2854,8 +2854,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="09"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="09"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="09"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="09"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="09"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="09"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="09"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="09"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 .explore3[data-disc-code="10"] .page-header::before { background-image: url("../img/explore/bg-top.png"); background-repeat: no-repeat; background-size: 100% auto; background-position: center top; }
 .explore3[data-disc-code="10"] .page-header::after { content: ""; display: block; width: 25%; height: 100%; position: absolute; top: 0; right: 0; bottom: 0; }
@@ -2942,8 +2942,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="10"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="10"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="10"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="10"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="10"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="10"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="10"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="10"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 .explore3[data-disc-code="12"] .page-header::before { background-image: url("../img/explore/bg-top.png"); background-repeat: no-repeat; background-size: 100% auto; background-position: center top; }
 .explore3[data-disc-code="12"] .page-header::after { content: ""; display: block; width: 25%; height: 100%; position: absolute; top: 0; right: 0; bottom: 0; }
@@ -3030,8 +3030,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="12"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="12"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="12"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="12"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="12"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="12"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="12"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="12"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 .explore3[data-disc-code="13"] .page-header::before { background-image: url("../img/explore/bg-top.png"); background-repeat: no-repeat; background-size: 100% auto; background-position: center top; }
 .explore3[data-disc-code="13"] .page-header::after { content: ""; display: block; width: 25%; height: 100%; position: absolute; top: 0; right: 0; bottom: 0; }
@@ -3118,8 +3118,8 @@ a { text-underline-offset: .25em; word-break: break-all; }
 .explore3[data-disc-code="13"] .page-content :not(.explore-slider) #admission .card-title-remark { display: inline-flex; flex: 1; align-items: center; white-space: nowrap; }
 .explore3[data-disc-code="13"] .page-content :not(.explore-slider) #admission .card-title-remark::before { content: ""; display: inline-block; width: 100%; height: 1px; background-color: #dee2e6; margin-left: 1rem; margin-right: .5rem; }
 .explore3[data-disc-code="13"] .page-content :not(.explore-slider) #admission .card-text { counter-reset: section; }
-.explore3[data-disc-code="13"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .25rem; }
-.explore3[data-disc-code="13"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .25rem); }
+.explore3[data-disc-code="13"] .page-content :not(.explore-slider) #admission .card-subtitle::before { counter-increment: section; content: counter(section); display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; font-size: 1.25rem; border: 2px solid #343a40; border-radius: 50rem; margin-right: .5rem; }
+.explore3[data-disc-code="13"] .page-content :not(.explore-slider) #admission .card-subtext { padding-left: calc(1.25rem*1.2 + .5rem); }
 .explore3[data-disc-code="13"] .page-content :not(.explore-slider) #admission .card-panel { margin-top: .5rem; padding-left: 0; }
 
 .explore3 .login-divider ~ .card { display: none; }

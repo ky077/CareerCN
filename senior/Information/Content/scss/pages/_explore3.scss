@@ -486,11 +486,11 @@
 						font-size: $h5-font-size;
 						border: 2px solid $body-color;
 						border-radius: $border-radius-pill;
-						margin-right: .25rem;
+						margin-right: .5rem;
 					}
 				}
 				.card-subtext{
-					padding-left: calc(#{$h5-font-size}*1.2 + .25rem);
+					padding-left: calc(#{$h5-font-size}*1.2 + .5rem);
 				}
 				.card-panel{
 					margin-top: .5rem;

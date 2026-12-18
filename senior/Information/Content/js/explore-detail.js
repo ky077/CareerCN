@@ -13,6 +13,45 @@
     if (!response.ok) throw Error('load');
     return response.json();
   };
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+  function renderComparison(body, items) {
+    const table = element('table');
+    const tbody = element('tbody');
+    (items || []).forEach(item => {
+      const row = element('tr');
+      const heading = element('th');
+      heading.appendChild(element('h4', 'card-subtitle', item.name));
+      const description = element('td');
+      description.appendChild(element('p', '', item.description));
+      row.append(heading, description);
+      tbody.appendChild(row);
+    });
+    table.appendChild(tbody);
+    body.replaceChildren(table);
+  }
+  function renderSchools(body, groups) {
+    body.replaceChildren();
+    (groups || []).forEach(group => {
+      const heading = element('h4', 'card-subtitle', group.name);
+      heading.appendChild(element('small', '', group.description));
+      const subtext = element('div', 'card-subtext');
+      const row = element('div', 'row row-cols-1 row-cols-md-2 g-4 pt-3');
+      (group.schools || []).forEach(school => {
+        const column = element('div', 'col');
+        const panel = element('div', 'card-panel');
+        panel.append(element('h5', 'card-panel-title', school.name), element('p', '', school.description));
+        column.appendChild(panel);
+        row.appendChild(column);
+      });
+      subtext.appendChild(row);
+      body.append(heading, subtext);
+    });
+  }
   function fillCards(cards) {
     for (const [id, data] of Object.entries(cards || {})) {
       const card = main.querySelector('#' + id);
@@ -23,6 +62,8 @@
       else if (heading && id !== 'admission') heading.textContent = data.title;
       const body = card.querySelector('.card-text');
       if (!body) continue;
+      if (id === 'compare' && data.items) { renderComparison(body, data.items); continue; }
+      if (id === 'school' && data.groups) { renderSchools(body, data.groups); continue; }
       const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT);
       const slots = [];
       while (walker.nextNode()) if (walker.currentNode.nodeValue.trim()) slots.push(walker.currentNode);
