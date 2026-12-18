@@ -145,7 +145,8 @@
       $sliderTitle.hide();
       const updateSliderTitle = () => {
         const rect = pageHeaderTitle.getBoundingClientRect();
-        const shouldShow = rect.bottom <= 0 || rect.top >= window.innerHeight;
+        const visibleHeight = Math.max(0, Math.min(rect.bottom, window.innerHeight) - Math.max(rect.top, 0));
+        const shouldShow = visibleHeight <= rect.height * 0.5;
         if (shouldShow === sliderShown) return;
         sliderShown = shouldShow;
         $sliderTitle.stop(true, true)[shouldShow ? 'slideDown' : 'slideUp'](220);
